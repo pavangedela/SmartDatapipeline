@@ -1,0 +1,4 @@
+payment_id,order_id,payment_method,amount_paid,payment_date
+901,5001,Credit Card,150.00,2026-02-01
+902,5002,PayPal,89.99,2026-02-02
+903,5004,Debit Card,45.00,2026-02-05

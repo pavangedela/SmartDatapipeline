@@ -1,0 +1,513 @@
+product_id,product_name,category,unit_price,supplier_id,stock_quantity
+P0001,Premium Bottle 1,Beauty,8911.27,SUP032,114.0
+P0002,Basic Headphones 2,Home & Kitchen,8136.24,SUP070,44.0
+P0003,Smart Bottle 3,Sports,405.11,SUP028,119.0
+P0004,Ultra Bottle 4,Sports,6756.44,SUP092,332.0
+P0005,Ultra Mixer 5,Be@uty,2683.49,SUP076,142.0
+P0006,Pro Bottle 6,Grocery,9117.51,SUP021,357.0
+P0007,Eco Backpack 7,Books,1907.14,SUP098,172.0
+P0008, Premium Mixer 8 ,Electronics,1204.86,SUP045,309.0
+P0009,Pro Bottle 9,Clothing,unknown,SUP069,63.0
+P0010,Premium Shoes 10,Books,3552.77,SUP081,316.0
+P0011,Eco Cookware 11,Grocery,2347.04,SUP009,23.0
+P0012,Classic Backpack 12,Beauty,11823.38,SUP030,443.0
+P0013,Smart Backpack 13,Electronics,5467.71,SUP047,83.0
+P0014,Eco Lamp 14,Clothing,8058.26,SUP090,479.0
+P0015,Basic Headphones 15,Beauty,7328.72,SUP022,273.0
+P0016,Classic Notebook 16,Beauty,5573.47,SUP035,473.0
+P0017,Basic Shoes 17,Beauty,2673.62,SUP042,431.0
+P0018,Pro Bottle 18,Grocery,2786.35,SUP005,412.0
+P0019,Smart Backpack 19,Clothing,840.02,SUP073,448.0
+P0020,Eco Lamp 20,Beauty,7882.15,SUP051,452.0
+P0021,Smart Notebook 21,Beauty,3214.58,SUP032,
+P0022,Ultra Backpack 22,Sports,8976.56,SUP055,459.0
+P0023,Smart T-Shirt 23,Sports,,SUP018,260.0
+P0024,Premium Bottle 24,Books,10340.04,SUP020,321.0
+P0025,Pro Mixer 25,Home & Kitchen,7176.68,SUP050,195.0
+P0026,Smart Shoes 26,Sports,3053.65,SUP071,440.0
+P0027,Basic Headphones 27,Electronics,8196.12,SUP069,384.0
+P0028,Pro T-Shirt 28,Clothing,1382.16,SUP056,80.0
+P0029,Premium Backpack 29,Books,11664.03,SUP098,91.0
+P0030,Premium Backpack 30,Sports,10107.79,SUP065,311.0
+P0031,Classic T-Shirt 31,Home & Kitchen,9161.77,SUP070,488.0
+P0032,Ultra Bottle 32,Grocery,7206.99,SUP063,-5
+P0033,Eco Backpack 33,Electronics,2910.69,SUP031,449.0
+P0034,Premium Headphones 34,Sports,8796.03,SUP009,500.0
+P0035,Ultra Notebook 35,Grocery,,SUP061,484.0
+P0036,Classic Backpack 36,Sports,6355.23,SUP078,216.0
+P0037,Ultra Lamp 37,Home & Kitchen,8569.45,SUP052,343.0
+P0038,Eco Mouse 38,Beauty,10800.29,SUP058,61.0
+P0039,Classic Headphones 39,Home & Kitchen,4089.46,SUP076,283.0
+P0040,Ultra Lamp 40,Home & Kitchen,134.94,SUP091,323.0
+P0041,Classic Headphones 41,Electronics,10869.67,SUP043,36.0
+P0042,Classic Backpack 42,Sports,8043.95,SUP028,276.0
+P0043,Basic Cookware 43,Home & Kitchen,6935.31,SUP032,401.0
+P0044,Pro Mixer 44,Books,2324.59,SUP013,337.0
+P0045,Eco Mixer 45,Books,4962.08,SUP094,27.0
+P0046,Basic Headphones 46,,773.38,SUP094,173.0
+P0047,Pro Headphones 47,Grocery,3020.69,SUP025,274.0
+P0048,Classic Mixer 48,Books,2241.87,SUP060,127.0
+P0049,Premium Mouse 49,Grocery,9705.67,SUP071,50.0
+P0050,Basic Shoes 50,Electronics,10040.37,SUP012,474.0
+P0051,Pro Lamp 51,Grocery,2036.58,SUP063,246.0
+P0052,Pro Mixer 52,Home & Kitchen,10834.09,SUP022,194.0
+P0053,Smart Backpack 53,Electronics,11121.82,SUP059,146.0
+P0054,Basic Shoes 54,Books,7959.02,SUP063,79.0
+P0055,Eco Lamp 55,Home & Kitchen,11626.05,SUP075,376.0
+P0056,Premium T-Shirt 56,Sports,732.18,SUP075,244.0
+P0057,Pro Shoes 57,Sports,1930.48,SUP066,41.0
+P0058,Classic Headphones 58,Grocery,7160.26,SUP087,441.0
+P0059,Smart Headphones 59,Home & Kitchen,11302.02,SUP073,126.0
+P0060,ultra bottle 60,Sports,7451.23,SUP054,336.0
+P0061,Ultra Shoes 61,Sports,3829.94,SUP034,104.0
+P0062,Basic T-Shirt 62,Beauty,2901.54,SUP051,67.0
+P0063,Basic Backpack 63,Beauty,5513.29,SUP097,479.0
+P0064, Premium Mouse 64 ,Electronics,7472.47,SUP073,51.0
+P0065,Ultra Lamp 65,Electronics,6094.83,SUP017,477.0
+P0066,Premium Lamp 66,Clothing,4465.22,SUP021,224.0
+P0067,Ultra Backpack 67,Grocery,7359.16,SUP084,270.0
+P0068,Basic Shoes 68,Electronics,3626.88,SUP085,53.0
+P0069,Eco Headphones 69,Home & Kitchen,10681.96,SUP096,283.0
+P0070,Eco Backpack 70,Home & Kitchen,7277.32,SUP092,175.0
+P0071,Basic Backpack 71,Home & Kitchen,6089.14,SUP033,463.0
+P0072,Premium Headphones 72,Grocery,7629.33,SUP036,22.0
+P0073,Eco Notebook 73,Electronics,7663.14,SUP034,82.0
+P0074,Smart Shoes 74,Beauty,8482.43,SUP072,4.0
+P0075,Premium Notebook 75,Electronics,6569.35,SUP048,298.0
+P0076,Classic Mixer 76,Sports,1572.1,SUP040,186.0
+P0077,Pro Bottle 77,Grocery,10792.05,SUP027,349.0
+P0078,Basic Headphones 78,Home & Kitchen,4275.81,SUP072,452.0
+P0079,Smart Cookware 79,,9006.01,SUP031,442.0
+P0080, Pro Notebook 80 ,Home & Kitchen,10582.81,SUP004,91.0
+P0081,Eco Mixer 81,Beauty,9636.51,SUP095,415.0
+P0082,Eco Notebook 82,Home & Kitchen,9458.91,SUP014,195.0
+P0083,Premium Mouse 83,Grocery,2707.31,SUP059,179.0
+P0084,Pro Lamp 84,Clothing,2713.16,SUP085,98.0
+P0085,Eco Backpack 85,Books,10378.88,SUP099,142.0
+P0086,Basic Shoes 86,Clothing,4825.56,SUP069,169.0
+P0087,Premium Backpack 87,,2183.06,SUP034,19.0
+P0088,Ultra Mixer 88,Electronics,4180.31,SUP041,223.0
+P0089,Ultra Headphones 89,Sports,4652.47,SUP074,97.0
+P0090,Premium Mixer 90,Clothing,69.21,SUP069,351.0
+P0091, Basic Lamp 91 ,Beauty,4401.81,SUP009,485.0
+P0092,Eco Cookware 92,Beauty,3800.61,SUP016,368.0
+P0093,Ultra Backpack 93,Clothing,8019.04,SUP042,206.0
+P0094,Eco Shoes 94,Beauty,1570.22,SUP054,340.0
+P0095,basic notebook 95,Books,7405.02,SUP039,207.0
+P0096,Pro Bottle 96,Sports,3680.61,SUP027,220.0
+P0097,Ultra Cookware 97,,7873.39,SUP060,226.0
+P0098,Basic Lamp 98,Books,6158.04,SUP095,86.0
+P0099,Premium Backpack 99,Beauty,6209.17,SUP082,317.0
+P0100,Premium Lamp 100,Clothing,8089.58,SUP029,412.0
+P0101,Classic Bottle 101,Home & Kitchen,601.3,SUP061,312.0
+P0102,Pro Headphones 102,Grocery,5491.68,SUP081,294.0
+P0103,Basic Mixer 103,Home & Kitchen,5957.3,SUP032,75.0
+P0104,Basic Bottle 104,Beauty,10717.18,SUP099,453.0
+P0105,Pro Mixer 105,Electronics,2664.37,SUP090,265.0
+P0106,Premium Shoes 106,Books,3027.17,SUP016,233.0
+P0107, Pro Mouse 107 ,Home & Kitchen,8027.22,SUP072,304.0
+P0108,Pro Mouse 108,Clothing,7370.81,SUP093,456.0
+P0109,Smart Shoes 109,Sports,5378.11,SUP021,380.0
+P0110, Smart Mouse 110 ,Grocery,,SUP032,430.0
+P0111,Eco Shoes 111,Beauty,5840.42,SUP031,140.0
+P0112,Premium Backpack 112,Books,2851.43,SUP043,163.0
+P0113,Premium Notebook 113 ,Sports,1851.58,SUP050,355.0
+P0114,Basic Lamp 114,Home & Kitchen,816.6,SUP053,
+P0115,Smart Mixer 115,Sports,793.14,SUP054,199.0
+P0116,Ultra Bottle 116,Grocery,10287.8,SUP098,294.0
+P0117,Smart Bottle 117,,,SUP039,385.0
+P0118,Pro Mixer 118,Books,6481.27,SUP095,279.0
+P0119, Ultra Lamp 119 ,Grocery,5883.83,SUP035,223.0
+P0120,Premium Mixer 120,Books,4066.08,SUP087,
+P0121,Basic Notebook 121,,10093.88,SUP017,318.0
+P0122,Premium Mixer 122,Sports,7122.71,SUP085,13.0
+P0123,Basic Mixer 123,Electronics,1670.74,SUP060,93.0
+P0124,Eco Mixer 124,,3961.19,SUP059,167.0
+P0125,Pro Mixer 125,Clothing,3374.44,SUP054,129.0
+P0126,Premium Mouse 126,Grocery,280.65,SUP070,26.0
+P0127,Classic Headphones 127,Clothing,9385.52,SUP084,20.0
+P0128,Premium Lamp 128,Grocery,2431.56,SUP003,318.0
+P0129,Classic Notebook 129,Home & Kitchen,5708.53,SUP015,288.0
+P0130,Smart Backpack 130,Home & Kitchen,9214.2,SUP022,310.0
+P0131,Basic Headphones 131,Sports,9344.39,SUP021,493.0
+P0132,Premium Cookware 132,Clothing,355.88,SUP040,294.0
+P0133,Smart Mixer 133,Beauty,11300.52,SUP026,38.0
+P0134,Basic Lamp 134,Sports,1266.82,SUP099,154.0
+P0135,Basic Cookware 135,Grocery,9675.86,SUP073,400.0
+P0136,Eco Shoes 136,Electronics,5168.55,SUP048,35.0
+P0137,Basic T-Shirt 137,Sports,200.21,SUP054,421.0
+P0138,Premium Mixer 138,Books,11531.37,SUP082,456.0
+P0139,Smart Notebook 139,Grocery,5253.51,SUP094,267.0
+P0140,Eco Cookware 140,Beauty,9707.79,SUP069,396.0
+P0141,Smart Mixer 141,,9917.35,SUP076,137.0
+P0142,Pro Lamp 142,Clothing,9977.07,SUP012,142.0
+P0143,Classic Mouse 143,Books,6859.27,SUP086,194.0
+P0144,Premium Mouse 144,Clothing,10218.74,SUP024,249.0
+P0145,Eco Backpack 145,Home & Kitchen,4116.39,SUP077,359.0
+P0146,Ultra Bottle 146,Clothing,6223.21,SUP025,43.0
+P0147,Basic Mixer 147,Home & Kitchen,5887.99,SUP098,123.0
+P0148,Smart Mouse 148,Beauty,5405.13,SUP003,47.0
+P0149,Classic Mixer 149,Clothing,8316.55,SUP040,339.0
+P0150,Eco Mouse 150,Sports,6663.56,SUP045,217.0
+P0151,Ultra T-Shirt 151,Beauty,4253.49,SUP059,138.0
+P0152,Eco Lamp 152,Clothing,1490.96,SUP025,161.0
+P0153,Basic Shoes 153,Electronics,11412.94,SUP089,94.0
+P0154,Classic Mouse 154,Home & Kitchen,3353.45,SUP076,500.0
+P0155,Ultra Cookware 155,Grocery,3431.12,SUP013,426.0
+P0156,Eco Lamp 156,Home & Kitchen,4361.89,SUP039,7.0
+P0157,Ultra Notebook 157,,,SUP007,283.0
+P0158,Basic Notebook 158,Clothing,7672.18,SUP097,251.0
+P0159,Pro Bottle 159,Electronics,6909.64,SUP061,
+P0160,Eco Notebook 160,Books,11587.66,SUP033,481.0
+P0161,Smart Headphones 161,Grocery,9874.1,SUP052,251.0
+P0162,Ultra Bottle 162,Electronics,1862.29,SUP073,485.0
+P0163,Premium Lamp 163,Clothing,1464.61,SUP098,213.0
+P0164, Ultra Cookware 164 ,Sports,2746.19,SUP067,194.0
+P0165,Smart Backpack 165,,10328.85,SUP055,156.0
+P0166,Ultra Bottle 166,Sports,7334.7,SUP095,50.0
+P0167,Classic Lamp 167,Grocery,3211.79,SUP011,80.0
+P0168,Classic Shoes 168,Home & Kitchen,946.1,SUP001,209.0
+P0169,Basic Cookware 169,Books,5664.92,SUP005,118.0
+P0170,Basic Backpack 170,Clothing,8450.4,SUP059,36.0
+P0171,Classic Backpack 171,Beauty,9464.33,SUP081,301.0
+P0172,Pro Lamp 172,Beauty,5129.84,SUP070,115.0
+P0173,Classic Backpack 173,Beauty,9928.07,SUP010,30.0
+P0174,Pro Backpack 174,Home & Kitchen,7160.37,SUP073,471.0
+P0175,Smart Headphones 175,Clothing,5650.41,SUP039,358.0
+P0176,Eco Shoes 176,Books,6502.32,SUP057,41.0
+P0177,Premium Mixer 177,Sports,,SUP078,128.0
+P0178,Premium Lamp 178,Electronics,11544.8,SUP074,300.0
+P0179,Pro Backpack 179,Electronics,6935.73,SUP098,387.0
+P0180,Smart Shoes 180,HOME & KITCHEN,7835.19,SUP036,92.0
+P0181,Smart Mouse 181,Sports,11630.18,SUP061,178.0
+P0182, Eco T-Shirt 182 ,Books,8057.77,SUP021,168.0
+P0183,Basic Mouse 183,Books,3493.49,SUP052,416.0
+P0184,Ultra Bottle 184,Grocery,5484.62,SUP041,129.0
+P0185,Premium Mixer 185,Clothing,10385.55,SUP001,336.0
+P0186,Ultra Mouse 186,Grocery,4987.72,SUP025,265.0
+P0187,Ultra Mouse 187,Clothing,7523.26,SUP098,26.0
+P0188,Eco Shoes 188,Home & Kitchen,1614.74,SUP037,224.0
+P0189,Smart Headphones 189,Beauty,394.02,SUP081,311.0
+P0190,Classic Notebook 190,Grocery,3762.77,SUP002,282.0
+P0191,Premium Lamp 191,Books,11907.47,SUP015,236.0
+P0192,Basic Notebook 192,Electronics,6005.09,SUP092,149.0
+P0193,Basic Backpack 193,Sports,5014.53,SUP062,241.0
+P0194,Smart Shoes 194,home & kitchen,1777.62,SUP025,471.0
+P0195,Ultra Notebook 195,Sports,10374.99,SUP036,395.0
+P0196,Pro Mixer 196,Grocery,4110.85,SUP065,136.0
+P0197,Premium Backpack 197,Grocery,8726.04,SUP076,296.0
+P0198,Smart Notebook 198,Beauty,5385.69,SUP062,176.0
+P0199,Ultra Shoes 199,Clothing,4557.04,SUP042,445.0
+P0200,Basic Lamp 200,Home & Kitchen,6882.55,SUP030,438.0
+P0201,Smart Bottle 201,Grocery,3851.53,SUP061,361.0
+P0202,Smart Mixer 202,Grocery,11861.54,SUP084,77.0
+P0203,Premium Notebook 203,Books,6051.88,SUP076,169.0
+P0204,Premium Mouse 204,Grocery,1240.65,SUP059,7.0
+P0205,Classic Mixer 205,Beauty,10457.52,SUP020,38.0
+P0206,Pro Backpack 206,Books,4095.15,SUP089,203.0
+P0207,Premium T-Shirt 207,Beauty,10235.33,SUP069,194.0
+P0208,Basic Mouse 208,Clothing,10474.85,SUP005,316.0
+P0209,Classic Backpack 209,Electronics,11969.24,SUP096,46.0
+P0210,Premium Headphones 210,Books,5351.4,SUP089,153.0
+P0211,Premium T-Shirt 211,Electronics,9563.71,SUP038,183.0
+P0212,Smart Notebook 212,Clothing,2967.4,SUP053,289.0
+P0213,Pro Notebook 213,Beauty,2080.47,SUP011,312.0
+P0214,Smart Cookware 214,Grocery,8213.14,SUP064,467.0
+P0215,Classic Lamp 215,Sports,5560.2,SUP033,235.0
+P0216,Basic Bottle 216,Clothing,10791.86,SUP060,461.0
+P0217,Basic Shoes 217,Clothing,1936.97,SUP057,483.0
+P0218,Ultra Backpack 218,Clothing,7684.96,SUP055,353.0
+P0219,Smart Backpack 219,Clothing,2429.84,SUP050,436.0
+P0220,Premium Lamp 220,Books,4606.68,SUP046,294.0
+P0221,Basic Backpack 221,Clothing,311.2,SUP085,202.0
+P0222,Premium Cookware 222,Clothing,10387.42,SUP100,381.0
+P0223,Ultra Mouse 223,Electronics,10002.26,SUP037,397.0
+P0224,Classic Cookware 224,Grocery,9632.89,SUP029,325.0
+P0225,Ultra Backpack 225,Home & Kitchen,8148.96,SUP093,392.0
+P0226,Basic Notebook 226,Beauty,7557.19,SUP081,330.0
+P0227,Eco Mouse 227 ,Electronics,447.74,SUP047,374.0
+P0228,Premium Backpack 228,Home & Kitchen,3953.62,SUP054,
+P0229,Classic Shoes 229,Home & Kitchen,10523.58,SUP047,271.0
+P0230,Eco Notebook 230,Sports,3120.05,SUP062,495.0
+P0231,Eco T-Shirt 231,Grocery,9660.38,SUP060,493.0
+P0232,Classic Lamp 232,Electronics,10328.54,SUP093,345.0
+P0233,Pro Shoes 233,Books,4420.38,SUP051,7.0
+P0234,Ultra Headphones 234,Clothing,5484.15,SUP087,383.0
+P0235,Eco Cookware 235,Beauty,4602.64,SUP082,481.0
+P0236,Premium Lamp 236,Clothing,5683.62,SUP080,452.0
+P0237,Eco Cookware 237,Sports,2694.56,SUP009,325.0
+P0238,Smart Backpack 238,Grocery,7808.06,SUP015,71.0
+P0239,Premium Backpack 239,Electronics,11951.33,SUP015,49.0
+P0240,Ultra Notebook 240,Home & Kitchen,4693.71,SUP048,343.0
+P0241,Basic Shoes 241,Beauty,5057.98,SUP096,372.0
+P0242,Smart Headphones 242,Home & Kitchen,10012.47,SUP079,208.0
+P0243,Premium T-Shirt 243,Clothing,2645.59,SUP057,486.0
+P0244,Pro T-Shirt 244,Home & Kitchen,1236.39,SUP088,188.0
+P0245, Basic T-Shirt 245 ,,772.63,SUP036,97.0
+P0246,Pro Mouse 246,Electronics,1144.59,SUP028,328.0
+P0247,Ultra Bottle 247,Beauty,653.46,SUP043,124.0
+P0248,Pro Cookware 248,Home & Kitchen,2501.41,SUP098,283.0
+P0249,Ultra Lamp 249,Home & Kitchen,9765.8,SUP030,168.0
+P0250,Cl@ssic Cookw@re 250,grocery,82.89,SUP019,66.0
+P0251,Eco Notebook 251,Sports,1362.73,SUP004,67.0
+P0252,Eco Lamp 252,Electronics,7086.38,SUP003,89.0
+P0253,Premium Notebook 253,Clothing,8913.27,SUP068,58.0
+P0254,Premium Mouse 254,Beauty,5406.34,SUP047,262.0
+P0255,Premium Mouse 255,sports,6070.38,SUP079,22.0
+P0256,Pro Shoes 256,Beauty,3653.78,SUP083,493.0
+P0257,Premium Mouse 257,Electronics,10175.06,SUP055,351.0
+P0258,SMART MOUSE 258,Electronics,927.29,SUP011,164.0
+P0259,Classic Headphones 259,Sports,1557.12,SUP080,324.0
+P0260,Ultra T-Shirt 260,Sports,4601.19,SUP077,271.0
+P0261,Smart Shoes 261,Clothing,7284.46,SUP013,406.0
+P0262,Premium Shoes 262,Beauty,8663.76,SUP028,220.0
+P0263,Classic Mixer 263,,4099.57,SUP059,204.0
+P0264,Basic Headphones 264,Books,3784.27,SUP041,340.0
+P0265,Eco Notebook 265,Clothing,8257.2,SUP061,34.0
+P0266,Pro Headphones 266,Electronics,1163.19,SUP013,381.0
+P0267, Eco Notebook 267 ,Beauty,6698.19,SUP076,489.0
+P0268, Ultra T-Shirt 268 ,Sports,8056.33,SUP053,181.0
+P0269,Basic Mixer 269,Grocery,10423.57,SUP093,26.0
+P0270,Ultra Backpack 270,Clothing,4251.52,SUP074,259.0
+P0271,Classic Mouse 271,Home & Kitchen ,2728.95,SUP014,179.0
+P0272,Ultra T-Shirt 272,Grocery,1421.99,SUP036,293.0
+P0273,Pro Mixer 273,Home & Kitchen,10149.45,SUP099,419.0
+P0274, Ultra Shoes 274 ,Sports,362.76,SUP085,424.0
+P0275, Eco Bottle 275 ,Beauty,2205.15,SUP090,390.0
+P0276,Eco T-Shirt 276,Clothing,,SUP019,289.0
+P0277,Smart Headphones 277,Beauty,,SUP082,
+P0278, Premium Shoes 278 ,Electronics,2620.05,SUP054,232.0
+P0279,Classic T-Shirt 279,Clothing,3773.38,SUP042,397.0
+P0280,Ultra Headphones 280,Sports,10605.82,SUP020,80.0
+P0281,Ultra Bottle 281,Grocery,8103.6,SUP035,226.0
+P0282,Smart Mouse 282,Beauty,7304.17,SUP054,139.0
+P0283,Pro Shoes 283,Home & Kitchen,1409.23,SUP056,56.0
+P0284,Basic Cookware 284,Clothing,5864.75,SUP086,157.0
+P0285,Classic Mixer 285,Electronics,11814.11,SUP008,3.0
+P0286,Eco Lamp 286,Home & Kitchen,9219.59,SUP098,130.0
+P0287,Eco Headphones 287,Clothing,141.38,SUP096,220.0
+P0288,Classic Mixer 288,Home & Kitchen,6413.89,SUP030,256.0
+P0289,pro t-shirt 289,Sports,910.37,SUP095,21.0
+P0290,Premium Mouse 290,Books,,SUP041,294.0
+P0291,Ultra Mixer 291,Books,8528.22,SUP054,148.0
+P0292,Smart Bottle 292,Electronics,11596.05,SUP022,410.0
+P0293,Smart T-Shirt 293,Sports,1102.24,SUP014,124.0
+P0294,Ultra Mixer 294,Books,6310.88,SUP051,445.0
+P0295,Basic T-Shirt 295,Clothing,2697.01,SUP100,86.0
+P0296,Ultra Headphones 296,Electronics,6390.26,SUP025,463.0
+P0297,Eco T-Shirt 297,Grocery,8741.91,SUP083,
+P0298,Classic Headphones 298,Home & Kitchen,1799.15,SUP026,88.0
+P0299,Classic Headphones 299,Sports,2166.07,SUP099,321.0
+P0300,Smart Cookware 300,Books,9130.29,SUP058,348.0
+P0301,Basic Cookware 301,Sports,3911.66,SUP081,161.0
+P0302,Smart Headphones 302,Home & Kitchen,5653.08,SUP081,
+P0303, Eco Cookware 303 ,,720.31,SUP065,37.0
+P0304,Smart Mouse 304,Clothing,498.44,SUP048,425.0
+P0305,Premium Headphones 305,Clothing,7398.97,SUP065,196.0
+P0306,Ultra Shoes 306,Books,11453.02,SUP095,
+P0307,Smart Cookware 307,Electronics,7839.11,SUP042,309.0
+P0308,Ultra Notebook 308,Books,11494.74,SUP058,52.0
+P0309,Pro T-Shirt 309,Grocery,11789.49,SUP011,258.0
+P0310,Classic Bottle 310,,3009.79,SUP057,224.0
+P0311,Ultra Cookware 311,Sports ,1946.18,SUP048,469.0
+P0312,Smart Mixer 312,Clothing,9304.63,SUP087,306.0
+P0313,Pro T-Shirt 313,Electronics,836.71,SUP013,285.0
+P0314,Smart Backpack 314,Beauty,3060.6,SUP085,493.0
+P0315,Pro Notebook 315,Sports,4033.01,SUP075,339.0
+P0316,Eco Backpack 316,Home & Kitchen,11613.94,SUP090,339.0
+P0317, Classic Cookware 317 ,Books,8520.28,SUP011,158.0
+P0318,Smart T-Shirt 318,Sports,9767.37,SUP086,359.0
+P0319,Basic Shoes 319,Grocery,1165.86,SUP086,
+P0320,Eco Bottle 320,Sports,4382.4,SUP024,486.0
+P0321,Eco Mouse 321,Home & Kitchen,2343.65,SUP018,79.0
+P0322, Eco Headphones 322 ,Electronics,6116.4,SUP070,427.0
+P0323,Ultra Bottle 323,Be@uty,7959.72,SUP099,316.0
+P0324,Ultra Mixer 324,Home & Kitchen,1892.47,SUP024,425.0
+P0325,Pro Cookware 325,Beauty,9717.88,SUP022,369.0
+P0326,Premium Mixer 326,Books,4402.74,SUP093,121.0
+P0327,Ultra Backpack 327,Books,9040.83,SUP058,119.0
+P0328,Classic Backpack 328,Sports,11588.85,SUP061,462.0
+P0329,Classic T-Shirt 329,Grocery,8155.44,SUP074,225.0
+P0330,Pro Backpack 330,Books,9348.36,SUP065,270.0
+P0331,Classic Lamp 331,Books,9624.85,SUP018,446.0
+P0332,Premium Mouse 332,Clothing,10495.57,SUP071,478.0
+P0333,Basic Shoes 333,Electronics,10221.29,SUP037,42.0
+P0334,Classic Backpack 334,,5418.81,SUP066,75.0
+P0335,Smart Headphones 335,Grocery,11359.58,SUP029,418.0
+P0336,Eco Bottle 336,Books,5007.43,SUP051,257.0
+P0337,Classic Mixer 337,Clothing,11934.57,SUP048,114.0
+P0338,Eco Headphones 338,Electronics,10078.0,SUP084,171.0
+P0339,Classic Notebook 339,Grocery,506.76,SUP061,356.0
+P0340,Classic Mouse 340,Grocery,5410.24,SUP001,463.0
+P0341,Premium Backpack 341,Electronics,2626.29,SUP020,280.0
+P0342,Ultra Shoes 342,Beauty,5107.32,SUP100,147.0
+P0343,Eco Headphones 343,Home & Kitchen,619.65,SUP054,327.0
+P0344,Ultra Mouse 344,Grocery,799.61,SUP064,305.0
+P0345,Premium Shoes 345,Sports,6921.39,SUP092,73.0
+P0346,Smart Bottle 346,Clothing,7396.59,SUP031,292.0
+P0347,Classic Headphones 347,Books,6305.16,SUP047,34.0
+P0348,Ultra Shoes 348,Sports,9447.41,SUP065,283.0
+P0349,Smart Mouse 349,Electronics,569.28,SUP050,191.0
+P0350,Basic Bottle 350,Clothing,4316.63,SUP009,176.0
+P0351,Basic Headphones 351,Home & Kitchen,9269.21,SUP095,387.0
+P0352,Classic Bottle 352,Clothing,4259.33,SUP044,
+P0353,Classic Mouse 353,Beauty,11770.77,SUP062,323.0
+P0354,Pro Notebook 354,Home & Kitchen,803.11,SUP100,483.0
+P0355,Premium Backpack 355,Books,2458.21,SUP026,453.0
+P0356,Eco Backpack 356,Electronics,,SUP070,242.0
+P0357,Premium Lamp 357,Clothing,3468.31,SUP100,24.0
+P0358,Basic T-Shirt 358,Grocery,3314.21,SUP048,223.0
+P0359,B@sic Mouse 359,Books,10740.81,SUP050,173.0
+P0360,Smart Mouse 360,Home & Kitchen,4439.16,SUP067,136.0
+P0361,Premium Mixer 361,Grocery,992.26,SUP078,421.0
+P0362,Ultra Backpack 362,Home & Kitchen,3887.8,SUP011,167.0
+P0363, ECO BACKPACK 363 ,Beauty,5378.14,SUP092,218.0
+P0364,Basic Mouse 364,Home & Kitchen,4250.34,SUP006,372.0
+P0365,Eco Cookware 365,Grocery,11977.9,SUP036,327.0
+P0366,Premium Headphones 366,Grocery,8070.32,SUP052,186.0
+P0367,Pro Notebook 367,Sports,11435.79,SUP019,434.0
+P0368,Basic Mouse 368,Sports,464.88,SUP009,120.0
+P0369,Basic T-Shirt 369,Grocery,4377.06,SUP073,
+P0370,Classic Mouse 370,,11388.39,SUP048,
+P0371,Premium Cookware 371,Grocery,1694.59,SUP047,203.0
+P0372,Basic Backpack 372,Clothing,3032.11,SUP015,13.0
+P0373,Classic Mouse 373,Beauty,6236.57,SUP072,60.0
+P0374,Pro Backpack 374,Clothing,8462.96,SUP028,313.0
+P0375,Basic Mouse 375,Clothing,2441.33,SUP018,436.0
+P0376,Smart Notebook 376,Electronics,10789.11,SUP057,44.0
+P0377,Basic T-Shirt 377,Grocery,8030.35,SUP091,33.0
+P0378,Ultra Backpack 378,Sports,10701.3,SUP021,364.0
+P0379,Basic Notebook 379,Beauty,9534.47,SUP066,114.0
+P0380,Classic Notebook 380, Electronics ,2878.23,SUP064,13.0
+P0381, Ultra Cookware 381 ,Clothing,4457.86,SUP071,66.0
+P0382,Premium Headphones 382,Sports,3745.33,SUP092,368.0
+P0383,Ultra Mixer 383,Books,9241.29,SUP074,37.0
+P0384,Eco Headphones 384,Home & Kitchen,5426.65,SUP088,264.0
+P0385,Classic Shoes 385,Clothing,7695.18,SUP024,393.0
+P0386,Smart Shoes 386,Home & Kitchen,10932.92,SUP008,425.0
+P0387,Ultra Notebook 387,Electronics,3683.59,SUP021,165.0
+P0388,Classic T-Shirt 388,Beauty,11372.37,SUP067,458.0
+P0389,Pro Headphones 389,Clothing,3043.98,SUP082,489.0
+P0390,Eco Notebook 390,Sports,7518.64,SUP079,273.0
+P0391,Ultra Notebook 391,Electronics,,SUP075,78.0
+P0392,Basic Cookware 392,Home & Kitchen,8661.28,SUP078,172.0
+P0393,Ultra Bottle 393,Grocery,9911.4,SUP004,41.0
+P0394,Basic Cookware 394,Electronics,3211.9,SUP027,392.0
+P0395,Smart Cookware 395,Sports,7685.58,SUP064,455.0
+P0396,Ultra Backpack 396,Beauty,7720.43,SUP039,247.0
+P0397,Pro Mixer 397,Home & Kitchen,3603.63,SUP010,352.0
+P0398,Classic Mouse 398,Electronics,5016.1,SUP060,
+P0399,Ultra Notebook 399,Clothing,3784.67,SUP092,163.0
+P0400,Pro T-Shirt 400,Beauty,11705.7,SUP017,389.0
+P0401,Ultra Shoes 401,Clothing,1318.0,SUP031,238.0
+P0402,Eco Mouse 402,Electronics,3011.88,SUP013,25.0
+P0403,Smart Cookware 403,Clothing,5046.13,SUP021,
+P0404,Ultra T-Shirt 404,Clothing,2317.71,SUP021,255.0
+P0405,Smart Mouse 405,Sports,10554.83,SUP064,11.0
+P0406,Smart Shoes 406,Electronics,5513.36,SUP031,110.0
+P0407, Eco Bottle 407 ,Sports,653.01,SUP064,305.0
+P0408,Basic Mouse 408,Grocery ,3463.98,SUP002,433.0
+P0409, Smart Notebook 409 ,Electronics,10595.23,SUP094,187.0
+P0410,Smart T-Shirt 410,Grocery,589.69,SUP007,291.0
+P0411,Classic T-Shirt 411,Sports,6660.57,SUP010,197.0
+P0412,Smart Shoes 412,Sports,3391.94,SUP080,348.0
+P0413,Premium Notebook 413,Sports,11702.21,SUP051,191.0
+P0414, Eco Shoes 414 ,Grocery,11270.37,SUP097,73.0
+P0415,Ultra Shoes 415,Home & Kitchen,4845.98,SUP006,23.0
+P0416,Classic T-Shirt 416,Electronics,9657.2,SUP067,233.0
+P0417, Ultra Shoes 417 ,Home & Kitchen,1719.52,SUP079,163.0
+P0418,Smart Cookware 418,Home & Kitchen,8884.61,SUP039,303.0
+P0419,Ultra Shoes 419,Clothing,6410.99,SUP091,288.0
+P0420,Smart Bottle 420,Clothing,4451.24,SUP087,56.0
+P0421,Ultra Backpack 421,Books,9571.02,SUP093,446.0
+P0422, Basic Bottle 422 ,Beauty,7182.67,SUP034,495.0
+P0423,Pro Cookware 423,Beauty,6952.31,SUP093,26.0
+P0424,Smart Notebook 424,Sports,6314.1,SUP093,317.0
+P0425,Pro Mixer 425,Grocery,1815.07,SUP088,124.0
+P0426,Ultra Headphones 426,Electronics,2329.06,SUP057,160.0
+P0427,Classic Mixer 427,Books,8301.17,SUP053,256.0
+P0428,Ultra Mouse 428,Grocery,10480.04,SUP095,372.0
+P0429,Basic Notebook 429,Electronics,6247.78,SUP072,166.0
+P0430,Smart Shoes 430,Beauty,4552.43,SUP023,235.0
+P0431,Eco Shoes 431,sports,4283.08,SUP099,444.0
+P0432,Basic Backpack 432,Beauty,7340.03,SUP025,490.0
+P0433,Eco Shoes 433,Home & Kitchen,3616.36,SUP039,394.0
+P0434,Basic Lamp 434,Clothing,8298.06,SUP063,162.0
+P0435,Eco Shoes 435,Books,11207.65,SUP093,140.0
+P0436,Premium Cookware 436,Clothing,8135.31,SUP049,458.0
+P0437,Pro T-Shirt 437,Books,,SUP019,148.0
+P0438,Eco Headphones 438,Electronics,4188.39,SUP057,335.0
+P0439,Basic Mouse 439,Clothing,2606.36,SUP069,138.0
+P0440,Basic Backpack 440,Sports,1689.55,SUP079,379.0
+P0441,Classic Lamp 441,Sports,655.7,SUP068,115.0
+P0442,Classic Bottle 442,Beauty,1246.47,SUP043,
+P0443,Premium Notebook 443,Books,110.92,SUP071,500.0
+P0444,Smart Mouse 444,Home & Kitchen,5754.99,SUP026,
+P0445,Eco Backpack 445,Clothing ,7768.13,SUP099,45.0
+P0446,Ultra Lamp 446,Beauty,6444.6,SUP093,435.0
+P0447,Classic Mixer 447,Electronics,10592.71,SUP023,478.0
+P0448,Pro Mixer 448,Electronics,9465.92,SUP024,479.0
+P0449,Pro Backpack 449,Beauty,10526.96,SUP002,152.0
+P0450,Ultra Headphones 450,Sports,,SUP043,145.0
+P0451,Basic Shoes 451,Books,6315.13,SUP018,435.0
+P0452,Smart Backpack 452,Sports,2353.29,SUP015,169.0
+P0453,Basic Mouse 453,Home & Kitchen,7796.66,SUP092,95.0
+P0454,Basic T-Shirt 454,Electronics,9499.46,SUP073,345.0
+P0455,Classic Notebook 455,Grocery,7350.52,SUP082,459.0
+P0456,Pro Mixer 456,Books,6207.12,SUP012,205.0
+P0457,Premium Notebook 457,Beauty,11781.12,SUP062,165.0
+P0458,Premium Backpack 458,Home & Kitchen,4633.1,SUP058,385.0
+P0459,Eco Backpack 459,Clothing,7009.99,SUP074,5.0
+P0460,Basic T-Shirt 460,,8328.28,SUP008,341.0
+P0461,Smart Backpack 461,Electronics,1957.78,SUP088,257.0
+P0462,Pro Backpack 462,Beauty,8298.66,SUP082,469.0
+P0463,Eco Cookware 463,Clothing,2688.37,SUP018,244.0
+P0464,Smart Cookware 464,Home & Kitchen,4514.19,SUP090,281.0
+P0465,Pro Shoes 465,Books,9633.64,SUP028,390.0
+P0466,Basic Cookware 466,Home & Kitchen,10483.84,SUP011,269.0
+P0467,Ultra T-Shirt 467,Books,982.41,SUP073,57.0
+P0468,Pro Shoes 468,,10839.42,SUP026,293.0
+P0469,Classic Notebook 469,SPORTS,,SUP067,226.0
+P0470,Basic Lamp 470,Electronics,8616.89,SUP063,46.0
+P0471,Smart Bottle 471,Sports,5467.97,SUP066,212.0
+P0472,Ultra Bottle 472,Books,6727.19,SUP087,413.0
+P0473,Basic Bottle 473,Clothing,4780.98,SUP001,381.0
+P0474,Ultra Headphones 474,Home & Kitchen,590.26,SUP045,358.0
+P0475,Ultra Bottle 475,Electronics,11218.2,SUP009,478.0
+P0476,Premium Backpack 476,Books,4935.37,SUP099,69.0
+P0477,Basic Mixer 477,Grocery,4524.18,SUP049,229.0
+P0478,Smart Mixer 478,Grocery,1008.07,SUP085,447.0
+P0479,Classic T-Shirt 479,Sports,1466.78,SUP069,201.0
+P0480,Classic Lamp 480,Sports,10025.95,SUP097,11.0
+P0481,Smart Shoes 481,Clothing,5117.75,SUP049,421.0
+P0482, Classic Mouse 482 ,Home & Kitchen,4185.95,SUP036,96.0
+P0483,Pro Headphones 483,BEAUTY,434.03,SUP085,214.0
+P0484,Pro Bottle 484,Sports,2925.2,SUP009,51.0
+P0485,Premium Mouse 485,Sports,7193.13,SUP091,446.0
+P0486,Classic Bottle 486,Electronics,,SUP030,276.0
+P0487,Pro Bottle 487,Home & Kitchen,1723.76,SUP038,119.0
+P0488,Basic Cookware 488,Grocery,3860.22,SUP077,395.0
+P0489,Pro T-Shirt 489,Beauty,2880.24,SUP019,338.0
+P0490,Classic Mixer 490,Sports,3640.29,SUP008,285.0
+P0491,Basic Notebook 491,Sports,7530.24,SUP055,284.0
+P0492,Premium T-Shirt 492,Books,,SUP086,195.0
+P0493,Ultra T-Shirt 493,Grocery,8370.58,SUP053,76.0
+P0494,Smart Notebook 494,Clothing,9065.03,SUP061,123.0
+P0495,Classic Backpack 495,Grocery,10297.48,SUP019,412.0
+P0496,Premium Shoes 496,Books,,SUP054,285.0
+P0497,Classic Mixer 497,Sports,2951.4,SUP027,
+P0498,Premium Mouse 498,Beauty,10173.09,SUP012,274.0
+P0499,Pro Lamp 499,Beauty,664.91,SUP049,344.0
+P0500,Ultra Bottle 500,Sports,,SUP025,411.0
+P0191,Premium Lamp 191,Books,11907.47,SUP015,236.0
+P0268, Ultra T-Shirt 268 ,Sports,8056.33,SUP053,181.0
+P0458,Premium Backpack 458,Home & Kitchen,4633.1,SUP058,385.0
+P0264,Basic Headphones 264,Books,3784.27,SUP041,340.0
+P0160,Eco Notebook 160,Books,11587.66,SUP033,481.0
+P0462,Pro Backpack 462,Beauty,8298.66,SUP082,469.0
+P0465,Pro Shoes 465,Books,9633.64,SUP028,390.0
+P0059,Smart Headphones 59,Home & Kitchen,11302.02,SUP073,126.0
+P0358,Basic T-Shirt 358,Grocery,3314.21,SUP048,223.0
+P0184,Ultra Bottle 184,Grocery,5484.62,SUP041,129.0
+P0262,Premium Shoes 262,Beauty,8663.76,SUP028,220.0
+P0447,Classic Mixer 447,Electronics,10592.71,SUP023,478.0

@@ -1,0 +1,4 @@
+teacher_id,teacher_name,department,email
+T301,Dr. Alan Turing,Computer Science,turing@univ.edu
+T302,Dr. Ada Lovelace,Data Science,lovelace@univ.edu
+T303,Dr. Nikola Tesla,Electrical Engineering,tesla@univ.edu

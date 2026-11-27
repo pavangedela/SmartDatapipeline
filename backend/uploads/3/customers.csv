@@ -1,0 +1,513 @@
+customer_id,customer_name,email,phone,city,state,signup_date,customer_segment
+C0001,Pooja Patel,poojapatel1@example.com,+918058982440,Coimbatore,Tamil Nadu,2024-03-03,Regular
+C0002,Aarav Patel,aaravpatel2@example.com,+916816145550,Visakhapatnam,Andhra Pradesh,2023-08-29,Premium
+C0003,Ishita Mishra,ishitamishra3@example.com,+918595884821,Delhi,Delhi,2024-02-23,Regular
+C0004,Pooja Rao,not-an-email,+919330806782,Chennai,Tamil Nadu,2024-08-02,Regular
+C0005,Pooja Naidu,poojanaidu5@example.com,+917543008060,Delhi,Delhi,2024-09-23,Regular
+C0006,Manoj Chowdhury,manojchowdhury6@example.com,+918135789708,Pune,Maharashtra,2025-08-12,New
+C0007,Rahul Chowdhury,rahulchowdhury7@example.com,+916872425923,Delhi,Delhi,2025-01-29,Regular
+C0008,Diya Das,diyadas8@example.com,+919711216152,Mumbai,Maharashtra,2024-03-29,Premium
+C0009,Aarav Verma,aaravverma9@example.com,+918376455067,BENGALURU,Karnataka,2026-04-11,Premium
+C0010,Sana Kumar,,+916842637307,Mumbai,Maharashtra,2024-11-06,New
+C0011,Sai Nair,sainair11@example.com,+917055402371,Mumbai,Maharashtra,2025-10-19,Premium
+C0012,Kiran Joshi,kiranjoshi12@example.com,+919528710502,Pune,Maharashtra,2025-09-27,Premium
+C0013,Varun Kumar,varunkumar13@example.com,+919147232770,Delhi,Delhi,2024-12-22,NEW
+C0014,Pooja Iyer,poojaiyer14@example.com,+916790479137,Bengaluru,Karnataka,01-15-2026,Premium
+C0015, Manoj Sharma ,manojsharma15@example.com,+919603771733,Vijayawada,Andhra Pradesh,2023-06-02,Premium
+C0016,Aarav Singh,aaravsingh16@example.com,+916590521614,Vijayawada,Andhra Pradesh,2026-07-15,New
+C0017,VIKRAM SHARMA,vikramsharma17@example.com,+916939393836,Hyderabad,Telangana,2025-11-01,Regular
+C0018,Diya Das,diyadas18@example.com,+918739023440,Pune,Maharashtra,2026-09-27,Premium
+C0019,Kavya Sharma,kavyasharma19@example.com,+916028399849,Delhi,Delhi,2025-12-25,Premium
+C0020,Aarav Sharma,aaravsharma20@example.com,+918273831457,Mumbai,Maharashtra,2024-07-16,Premium
+C0021,Aarav Gupta,aaravgupta21@example.com,+919492483651,Visakhapatnam,Andhra Pradesh,2026-10-12,Regular
+C0022,Ananya Chowdhury,ananyachowdhury22@example.com,+916413665007,Bengaluru,Karnataka,2025-12-09,New 
+C0023,Arjun Das, arjundas23@example.com ,12345,Chennai,Tamil Nadu,2024-05-31,Regular
+C0024,Aditya Reddy,adityareddy24@example.com,+917602244331,Visakhapatnam,Andhra Pradesh,2025-04-11,Regular
+C0025,Ishita Mishra,ishitamishra25@example.com,+916970049535,Coimbatore,Tamil Nadu,2024-09-06,Premium
+C0026, Diya Reddy ,diyareddy26@example.com,+917740657035,Hyderabad,Telangana,2025-02-15,Regular
+C0027,Kavya Sharma,kavyasharma27@example.com,+918734812163,Kolkata,West Bengal,2023-01-20,Premium
+C0028,Rohan Iyer,rohaniyer28@example.com,+919630663819,,Karnataka,2025-06-07,Premium
+C0029,S@i N@ir,sainair29@example.com,+916409575959,Pune,Maharashtra,2025-12-17,New
+C0030,Arjun Chowdhury,arjunchowdhury30@example.com,+919728533643,Chennai,Tamil Nadu,2026-03-06,Regular
+C0031,Diya Chowdhury,,+916319322484,Visakhapatnam,Andhra Pradesh,2024/07/28,Premium
+C0032,Diya Kumar,diyakumar32@example.com,+919989021123,Coimbatore,Tamil Nadu,2024-10-06,New
+C0033,Sai Kumar,saikumar33@example.com,+919230908336,Chennai,Tamil Nadu,2025-03-26,New
+C0034,Meera Das,meeradas34@example.com,+917032820212,Visakhapatnam,Andhra Pradesh,03-06-2026,Regular
+C0035,Rahul Singh,rahulsingh35@example.com,+919245317068,Kolkata,West Bengal,2023-10-14,Premium
+C0036,Manoj Mishra,manojmishra36@example.com,+917485455239,Hyderabad,Telangana,2023-04-20,New
+C0037,Ishita Nair,ishitanair37@example.com,+916326495888,Mumbai,Maharashtra,2024-11-28,Premium
+C0038,Nandini Singh,nandinisingh38@example.com,+919322393065,Coimbatore,Tamil Nadu,2024-10-30,New
+C0039,Varun Iyer,varuniyer39@example.com,+916979846924,Visakhapatnam,Andhra Pradesh,2024-12-29,Premium
+C0040, Neha Kumar ,nehakumar40@example.com,+918919267198,Mumbai,Maharashtra,2026-04-14,Premium
+C0041,Rohan Joshi,rohanjoshi41@example.com,+918656935034,Mumbai,Maharashtra,2024-08-27,New
+C0042,Rohan Verma,rohanverma42@example.com,+916662373991,Hyderabad,Telangana,2025-02-17,Premium
+C0043,Aditya Rao,adityarao43@example.com,+917549195708,Bengaluru,Karnataka,2023-08-07,
+C0044,Sana Iyer,sanaiyer44@example.com,+917545833869,Vijayawada,Andhra Pradesh,2024-07-06,New
+C0045,Rohan Kumar, rohankumar45@example.com ,+917851042925,Bengaluru,Karnataka,2025-07-08,Premium
+C0046,Manoj Singh,manojsingh46@example.com,+916443639751,Kolkata,West Bengal,2023-02-23,New
+C0047,Pooja Reddy,poojareddy47@example.com,+918563771436,Pune,Maharashtra,2026-05-09,Regular
+C0048,Aarav Verma,aaravverma48@example.com,+917777300707,,Maharashtra,2025-03-05,
+C0049,Ishita Das,ishitadas49@example.com,+918238126936,Kolkata,West Bengal,2023-12-14,Premium
+C0050,Meera Kumar,meerakumar50@example.com,+917154998170,Mumbai,Maharashtra,2024-09-08,Regular
+C0051,Vikram Reddy,vikramreddy51@example.com,+916718150313,Delhi,Delhi,2025/06/09,Regular
+C0052,Sana Iyer,sanaiyer52@example.com,+919361527572,Mumbai,Maharashtra,2023-06-07,Regular
+C0053,Ishita Mishra,ishitamishra53@example.com,+918684499242,Visakhapatnam,Andhra Pradesh,2025-10-12,Premium 
+C0054,Arjun Iyer,arjuniyer54@example.com,+916459442845,Coimbatore,Tamil Nadu,2023-10-05,Regular
+C0055,Aditya Rao,adityarao55@example.com,+919614701965,Vijayawada,Andhra Pradesh,2026-06-24,Regular
+C0056,Varun Rao,varunrao56@example.com,+917849482575,Pune,Maharashtra,2026-08-26,Premium
+C0057,Sana Rao,sanarao57@example.com,+918590772665,Bengaluru,Karnataka,2024-02-16,Regular
+C0058,Meera Singh,meerasingh58@example.com,+917370685826,Pune,Maharashtra,2024-08-19,Premium
+C0059,Sai Joshi,saijoshi59@example.com,+917041204430,delhi,Delhi,2024-10-29,Regular
+C0060,Aditya Rao,adityarao60@example.com,+916489144474,Visakhapatnam,Andhra Pradesh,2026-02-28,New
+C0061,Pooja Kumar,poojakumar61@example.com,+918927933468,Coimbatore,Tamil Nadu,2026-01-31,New
+C0062, Arjun Iyer ,arjuniyer62@example.com,+919426033231,Delhi,Delhi,2024-08-19,Premium
+C0063,Neha Naidu,nehanaidu63@example.com,+918144490990,Hyderabad,Telangana,2023-10-13,Premium
+C0064,Ishita Verma,ishitaverma64@example.com,+918828935922,Visakhapatnam,Andhra Pradesh,2023-11-12,Premium
+C0065,Aditya Reddy,adityareddy65@example.com,+917928726872,Mumbai,Maharashtra,2026-05-09,Regular
+C0066,Aditya Gupta,adityagupta66@example.com,+918175884729,Coimbatore,Tamil Nadu,2025-05-06,Premium
+C0067,Priya Mishra,priyamishra67@example.com,,Vijayawada,Andhra Pradesh,2026-01-04,Premium
+C0068,Ananya Joshi,ananyajoshi68@example.com,,Hyderabad,Telangana,2026-09-08,Premium
+C0069,Meera Naidu,,+918631431563,Pune,Maharashtra,2023-04-01,Premium
+C0070,Rahul Joshi,rahuljoshi70@example.com,+917848792488,Mumbai,Maharashtra,2023-08-05,New
+C0071,Kiran Patel,kiranpatel71@example.com,+918193337732,Hyderabad,Telangana,2025-11-28,Premium
+C0072,Sai Patel,saipatel72@example.com,+917914604319,Coimbatore,Tamil Nadu,2025-02-05,Regular
+C0073,Sai Mishra,saimishra73@example.com,+918149484176,Delhi,Delhi,2023-11-05,Regular
+C0074,Kavya Reddy,,+917268871731,Vijayawada,Andhra Pradesh,2025-05-01,New
+C0075,Vikram Rao,vikramrao75@example.com,+917339558843,Hyderabad,Telangana,2024-12-03,Regular
+C0076,Manoj Iyer,manojiyer76@example.com,+917495938377,Chennai,Tamil Nadu,2025-09-02,New
+C0077,Varun Rao,varunrao77@example.com,,,Delhi,2024-09-06,New
+C0078,Aarav Nair,aaravnair78@example.com,+917473508573,Hyderabad,Telangana,2026-08-20,New
+C0079,Ishita Gupta,ishitagupta79@example.com,+916749270915,,Karnataka,2026-02-04,New
+C0080,Pooja Singh,poojasingh80@example.com,+917984507492,Pune,Maharashtra,2024-04-19,Regular
+C0081,Meera Naidu,meeranaidu81@example.com,+918823115971,Bengaluru,Karnataka,2025-06-04,Regular
+C0082,Nandini Chowdhury,nandinichowdhury82@example.com,+916847501988,Vijayawada,Andhra Pradesh,2025-07-09,Premium
+C0083,Aditya Sharma,adityasharma83@example.com,+919026816435,Mumbai,Maharashtra,2024-03-15,
+C0084,Rohan Das,rohandas84@example.com,+916437021700,Visakhapatnam,Andhra Pradesh,2026-01-04,New
+C0085,Rahul Patel,,+917965164102,Pune,Maharashtra,2023-08-22,Regular
+C0086,Manoj Naidu,manojnaidu86@example.com,+917346060408,Delhi,Delhi,2026-05-07,Regular
+C0087,Aditya Das,adityadas87@example.com,+916490623034,Coimbatore,Tamil Nadu,2024-12-13,Regular
+C0088,Nandini Kumar,nandinikumar88@example.com,+919494979199,Delhi,Delhi,2026-10-11,Premium
+C0089,Nandini Das,nandinidas89@example.com,+916364006941,Visakhapatnam,Andhra Pradesh,2026-10-08,New
+C0090,Ananya Patel,ananyapatel90@example.com,+917311597141,Pune,Maharashtra,2023-08-28,New
+C0091,Vikram Gupta,vikramgupta91@example.com,+917668437028,,Maharashtra,2025-05-06,Premium
+C0092,Sai Singh, saisingh92@example.com ,+917816937739,Bengaluru,Karnataka,2024-01-16,Regular
+C0093,Meera Gupta,meeragupta93@example.com,+916716681967,Kolkata,West Bengal,2025-09-29,Regular
+C0094,Meer@ R@o,meerarao94@example.com,+919616298963,Bengaluru,Karnataka,2025-07-12,Premium
+C0095,Priya Sharma,priyasharma95@example.com,+918081379485,Vijayawada,Andhra Pradesh,2023-10-07,New
+C0096,Pooj@ Gupt@,poojagupta96@example.com,+918804913277,Mumbai,Maharashtra,2025-10-10,Regular
+C0097,Neha Mishra,nehamishra97@example.com,+919607307823,Delhi,Delhi,2025-06-28,Regular
+C0098,Rohan Das,rohandas98@example.com,+916132545712,Bengaluru,Karnataka,2024-03-27,Regular
+C0099,Kiran Patel,kiranpatel99@example.com,+918309011435,Vijayawada,Andhra Pradesh,2024-08-14,New
+C0100,Sai Mishra,saimishra100@example.com,+919318066826,Delhi,Delhi,2025-10-11,Premium
+C0101, Ananya Das ,ananyadas101@example.com,+916490513828,Kolkata,West Bengal,2024-07-02,Premium
+C0102,Pooja Nair,poojanair102@example.com,+919250372185,,Maharashtra,2023-03-27,Premium
+C0103,Pooja Patel,poojapatel103@example.com,+917826025489,Delhi,Delhi,2023-07-29,Premium
+C0104,Sana Nair,sananair104@example.com,+916138428506,Chennai,Tamil Nadu,2025-07-10,Regular
+C0105,Rohan Iyer,,+919716394243,Pune,Maharashtra,2023-08-29,New
+C0106,Sai Mishra,saimishra106@example.com,+917505947987,Chennai,Tamil Nadu,2026-06-03,Premium
+C0107,Meera Das,meeradas107@example.com,+916598009614,Mumbai,Maharashtra,2024-02-28,New
+C0108,Sai Rao,sairao108@example.com,+918286128610,Vijayawada,Andhra Pradesh,2024-07-29,Premium
+C0109,Meera Rao,meerarao109@example.com,+919023887882,Kolkata,West Bengal,2024-08-22,Regular
+C0110,Kiran Nair,kirannair110@example.com,+918209395548,Coimbatore,Tamil Nadu,2026-10-23,New
+C0111,Neha Chowdhury,nehachowdhury111@example.com,+916254630933,Bengaluru,Karnataka,2024-07-21,Premium
+C0112,Vikram Patel,vikrampatel112@example.com,+916628110811,Bengaluru,Karnataka,2024-10-21,New
+C0113,Kavya Kumar,kavyakumar113@example.com,+918480023764,Mumbai,Maharashtra,07-19-2026,Regular
+C0114,Aditya Iyer,adityaiyer114@example.com,+916324339920,Mumbai,Maharashtra,2026-07-21,New
+C0115, Manoj Mishra ,manojmishra115@example.com,+917194970235,Mumbai,Maharashtra,2025-01-25,Regular
+C0116,Rahul Das,rahuldas116@example.com,+916010621799,,Delhi,2023-07-10,Premium
+C0117,Priya Nair,priyanair117@example.com,+916272003213,Delhi,Delhi,2025-12-30,Regular
+C0118,Neha Nair,nehanair118@example.com,+916909895115,Chennai,Tamil Nadu,2025-10-10,Regular
+C0119,Sana Rao,sanarao119@example.com,+918350680837,Pune,Maharashtra,2026-03-29,New
+C0120,Kavya Joshi,kavyajoshi120@example.com,+917476350425,Coimbatore,Tamil Nadu,2026-10-29,New
+C0121,Ananya Naidu,ananyanaidu121@example.com,+919366780879,Vijayawada,Andhra Pradesh,2025-07-30,New
+C0122,Meera Iyer,meeraiyer122@example.com,+917960730480,Hyderabad,Telangana,2023-01-02,Regular
+C0123,Vikram Chowdhury,vikramchowdhury123@example.com,+918791716713,Chennai,Tamil Nadu,2024-09-10,New
+C0124,Rohan Naidu,rohannaidu124@example.com,,Visakhapatnam,Andhra Pradesh,2024-05-27,New
+C0125,Meera Sharma,,+917702274064,Pune,Maharashtra,07-05-2026,Regular
+C0126,Neha Naidu,nehanaidu126@example.com,+916391697534,Chennai,Tamil Nadu,2023-07-14,New
+C0127,Kavya Reddy,kavyareddy127@example.com,+916569941254,Chennai,Tamil Nadu,2026-04-30,New
+C0128,Varun Sharma,varunsharma128@example.com,+916034628465,Kolkata,West Bengal,2024-12-04,New
+C0129, Vikram Iyer ,vikramiyer129@example.com,+916304205279,Mumbai,Maharashtra,2024-04-13,Regular
+C0130,Ananya Reddy,ananyareddy130@example.com,+917345834347,Hyderabad,Telangana,2025-01-22,Regular
+C0131,Aditya Joshi, adityajoshi131@example.com ,+919493388627,Bengaluru,Karnataka,2023-09-30,Premium
+C0132, Rohan Gupta ,rohangupta132@example.com,+918419317349,Bengaluru,Karnataka,2023-01-18,Premium
+C0133,Varun Rao,varunrao133@example.com,+919102821948,Bengaluru,Karnataka,2024-03-12,Premium
+C0134,Neha Das,nehadas134@example.com,+918948779260,Bengaluru,Karnataka,2025-06-25,New
+C0135,Ananya Kumar, ananyakumar135@example.com ,+919231729466,Hyderabad,Telangana,2023-09-10,Premium
+C0136,Priya Singh,priyasingh136@example.com,+917350782959,Mumbai,Maharashtra,2023-10-14,New
+C0137,Rohan Patel,rohanpatel137@example.com,+918376820435,Visakhapatnam,Andhra Pradesh,2026-05-15,Premium
+C0138,Sana Joshi,sanajoshi138@example.com,+918965572185,Coimbatore,Tamil Nadu,2023-02-24,Premium
+C0139,Arjun Gupta,arjungupta139@example.com,+918606731065,Visakhapatnam,Andhra Pradesh,2025-11-09,New
+C0140,Sana Naidu,sananaidu140@example.com,+916234372626,Mumbai,Maharashtra,2024-05-05,Regular
+C0141,Ananya Patel,ananyapatel141@example.com,+918145690670,Mumbai,Maharashtra,2026-07-30,Premium
+C0142,Manoj Chowdhury,manojchowdhury142@example.com,+916051827414, Hyderabad ,Telangana,2025-01-09,Regular
+C0143,Aditya Nair,adityanair143@example.com,+919603362908,Bengaluru,Karnataka,2026-03-10,Regular
+C0144,Pooja Naidu,poojanaidu144@example.com,+916742042844,Pune,Maharashtra,2025-08-22,New
+C0145,Sai Reddy,saireddy145@example.com,+916059242317,Vijayawada,Andhra Pradesh,2024-06-20,New
+C0146,Diya Joshi,diyajoshi146@example.com,+917709289717,Vijayawada,Andhra Pradesh,2025-11-03,Regular
+C0147,Neha Singh,nehasingh147@example.com,+919014253738,Kolkata,West Bengal,2025-04-03,New
+C0148,Pooja Das,poojadas148@example.com,+916655757505,Kolkata,West Bengal,07-22-2024,New
+C0149,Rohan Gupta,rohangupta149@example.com,+919955342162,Visakhapatnam,Andhra Pradesh,2024-02-21,
+C0150,Rahul Singh,rahulsingh150@example.com,+918518728422,Kolkata,West Bengal,2026-07-23,Premium
+C0151,Sana Mishra,sanamishra151@example.com,+917878988236,Hyderabad,Telangana,2024-05-03, New 
+C0152,Rohan Chowdhury,rohanchowdhury152@example.com,+917866092821,Chennai,Tamil Nadu,2023-08-26,Regular
+C0153,Nandini Sharma,nandinisharma153@example.com,+917328390707,Coimbatore,Tamil Nadu,2026-09-26,Premium
+C0154,Ananya Sharma,ananyasharma154@example.com,+919040409964,Bengaluru,Karnataka,2023/10/09,Premium
+C0155,Meera Iyer,meeraiyer155@example.com,+917489087190,Vijayawada,Andhra Pradesh,2025-12-07,Premium
+C0156,Meera Rao,,+916545162815,Visakhapatnam,Andhra Pradesh,2024-07-04,Premium
+C0157,Aarav Rao,aaravrao157@example.com,+919466501821,Hyder@b@d,Telangana,2025-05-29,Regular
+C0158,Rohan Verma,rohanverma158@example.com,+919059405041,Kolkata,West Bengal,2026-03-26,Premium
+C0159,Kavya Iyer,kavyaiyer159@example.com,+918193791472,Hyderabad,Telangana,2025-01-07,New
+C0160,Sai Kumar,saikumar160@example.com,+917579206999,Delhi,Delhi,2023-11-19,Regular
+C0161,Sai Naidu,sainaidu161@example.com,+919104309491,Hyderabad,Telangana,2023-08-25,New
+C0162,Aarav Sharma,aaravsharma162@example.com,+919688041196,Kolkata,West Bengal,2023-01-26,New
+C0163,Kavya Rao,kavyarao163@example.com,+917644884312,Vijayawada,Andhra Pradesh,2023-11-04,New
+C0164,Pooja Joshi,poojajoshi164@example.com,+919925375344,Vijayawada,Andhra Pradesh,2026-09-04,Regular
+C0165,Rahul Patel,rahulpatel165@example.com,+917787808459,Chennai,Tamil Nadu,2024-10-17,Regular
+C0166,Sai Rao,sairao166@example.com,+916512823094,Hyderabad,Telangana,2025-10-25,Premium
+C0167, Meera Patel ,meerapatel167@example.com,+919454605491,Vijayawada,Andhra Pradesh,2025-11-22,
+C0168,Rohan Chowdhury,rohanchowdhury168@example.com,+917997564262,Mumbai,Maharashtra,2024-08-01,Regular
+C0169,Rohan Gupta,rohangupta169@example.com,+917961709893,Pune,Maharashtra,2023-01-17,Regular
+C0170,Sana Das,sanadas170@example.com,+919369432855,Chennai,Tamil Nadu,2024-09-14,Premium
+C0171,Ishita Iyer,ishitaiyer171@example.com,+917581723170,Coimbatore,Tamil Nadu,2026-04-26,Regular
+C0172,Pooja Joshi,poojajoshi172@example.com,+919418680334,Chennai,Tamil Nadu,2024-05-17,New
+C0173,Neha Sharma,nehasharma173@example.com,+917000717686,Vijayawada,Andhra Pradesh,2026-01-14,Regular
+C0174,Rahul Sharma,rahulsharma174@example.com,+919259575902,Vijayawada,Andhra Pradesh,2026-09-08,Regular
+C0175,Ananya Patel,ananyapatel175@example.com,+918275535874,Visakhapatnam,Andhra Pradesh,2024-05-02,Regular
+C0176,Diya Kumar,diyakumar176@example.com,+919056524105,Delhi,Delhi,2024-07-27,New
+C0177,Ishita Chowdhury,ishitachowdhury177@example.com,+919631413038,Vijayawada,Andhra Pradesh,2025-11-30,Regular
+C0178,Varun Mishra,varunmishra178@example.com,+916364653118,Pune,Maharashtra,2026-04-04,New
+C0179,Vikram Naidu,vikramnaidu179@example.com,+919521713809,Kolkata,West Bengal,2025-03-18,New
+C0180,Sai Sharma,saisharma180@example.com,,Coimbatore,Tamil Nadu,2026-09-18,New
+C0181,Sana Verma,sanaverma181@example.com,+919654646530,Chennai,Tamil Nadu,2024-10-07, Regular 
+C0182,Rahul Iyer,rahuliyer182@example.com,+917168041588,Pune,Maharashtra,2024-04-23,
+C0183,Vikram Joshi,vikramjoshi183@example.com,+919307754533,Chennai,Tamil Nadu,2026-04-12,New
+C0184,Ananya Kumar,ananyakumar184@example.com,+917930874468,Bengaluru,Karnataka,08-12-2025,Regular
+C0185,Ananya Gupta,ananyagupta185@example.com,+917538832840,Mumbai,Maharashtra,2024-03-01,Regular
+C0186,Varun Verma,varunverma186@example.com,+919661383114,Visakhapatnam,Andhra Pradesh,2023-09-03, New 
+C0187,Sana Nair,sananair187@example.com,+919026684093,Bengaluru,Karnataka,2026-05-20,New
+C0188,Rahul Kumar,rahulkumar188@example.com,+916391756438,Chennai,Tamil Nadu,2024-05-23,Regular
+C0189,Manoj Sharma,manojsharma189@example.com,+918908480456,Mumbai,Maharashtra,2024-09-04,Regular
+C0190,Aarav Singh,aaravsingh190@example.com,+919670484662,Bengaluru,Karnataka,2025-07-15,Premium
+C0191,Ishita Reddy,ishitareddy191@example.com,+917984460654,Kolkata,West Bengal,2023-07-28,New
+C0192,Aarav Sharma, aaravsharma192@example.com ,+919566422012,Hyderabad,Telangana,2024-03-31,new
+C0193,Aditya Rao,adityarao193@example.com,+918947572742,Chennai,Tamil Nadu,2026-07-14,Premium
+C0194,Sai Das,saidas194@example.com,+917111626210,Hyderabad,Telangana,2023-06-03,New
+C0195,Arjun Chowdhury,,,Hyderabad,Telangana,2025-06-27,New
+C0196,Rahul Reddy,rahulreddy196@example.com,+916183379287,Hyderabad,Telangana,2025-08-02,New
+C0197,Sai Singh,saisingh197@example.com,+919529111904,Bengaluru,Karnataka,2025-03-19,Regular
+C0198,Aditya Naidu,adityanaidu198@example.com,+917832508021, Vijayawada ,Andhra Pradesh,2023-12-20,Regular
+C0199,Meera Verma,meeraverma199@example.com,+917201966146,Chennai,Tamil Nadu,2025-07-02,New
+C0200,Nandini Das,nandinidas200@example.com,+918649896750,Vijayawada,Andhra Pradesh,2024-05-18,Premium
+C0201,Kavya Singh,kavyasingh201@example.com,+919791505105,Visakhapatnam,Andhra Pradesh,2026-02-01,Regular
+C0202,Rohan Verma,rohanverma202@example.com,+917645038111,Vijayawada,Andhra Pradesh,2023-10-09,Regular
+C0203,Manoj Patel,manojpatel203@example.com,+918709069459,Chennai,Tamil Nadu,2026-01-18,New
+C0204,Priya Iyer, priyaiyer204@example.com ,+918338686158,Mumbai,Maharashtra,2025-09-19,Regular
+C0205,Manoj Rao,manojrao205@example.com,+917668084889,Coimbatore,Tamil Nadu,2024-07-07,New
+C0206,Rahul Das,rahuldas206@example.com,+916940684569,Vijayawada,Andhra Pradesh,2023-03-02,Regular
+C0207,Kavya Gupta,kavyagupta207@example.com,+917535162577,Vijayawada,Andhra Pradesh,2026-04-11,New
+C0208,Ananya Patel,ananyapatel208@example.com,+918821211202,Bengaluru,Karnataka,2024-05-08,Regular
+C0209, Diya Joshi ,diyajoshi209@example.com,+916942365574,Kolkata,West Bengal,2026-03-25,Regular
+C0210,Meera Kumar,meerakumar210@example.com,+917015979384,Pune,Maharashtra,2026-04-28,Regular
+C0211,Sai Sharma,saisharma211@example.com,+919021307114,Pune,Maharashtra,21/12/2024,Premium
+C0212,Vikram Das,vikramdas212@example.com,+916808457424,coimbatore,Tamil Nadu,2025-10-05,Premium
+C0213,Meera Iyer,meeraiyer213@example.com,+916163053047,Visakhapatnam,Andhra Pradesh,2023-07-04,
+C0214,Nandini Patel,nandinipatel214@example.com,+916085590073,Chennai,Tamil Nadu,2025-12-14,Regular
+C0215,Rahul Chowdhury,rahulchowdhury215@example.com,+918637688758,Vijayawada,Andhra Pradesh,2024-02-17,New
+C0216,Meera Chowdhury,meerachowdhury216@example.com,+919446386747,Pune,Maharashtra,2024-10-24,New
+C0217,Vikram Das,vikramdas217@example.com,+919026647734,Vijayawada,Andhra Pradesh,2023-10-18,New
+C0218,Priya Reddy,priyareddy218@example.com,+917604560177,Kolkata,West Bengal,2026-09-18,Regular
+C0219,Ananya Rao,ananyarao219@example.com,+917296071464,,Tamil Nadu,2024-10-22,New
+C0220,Neha Joshi,nehajoshi220@example.com,+918745626499,Bengaluru,Karnataka,2025-09-24,Premium
+C0221,Meera Mishra,meeramishra221@example.com,+918413674172,Pune,Maharashtra,2026-06-10,Regular
+C0222,Sai Nair,sainair222@example.com,+916753129506,Chennai,Tamil Nadu,2025-02-13,Regular
+C0223,Vikram Kumar,vikramkumar223@example.com,+919130305126,Visakhapatnam,Andhra Pradesh,2023-01-04,Premium
+C0224,Aditya Nair,adityanair224@example.com,+919310691309,Coimbatore,Tamil Nadu,2026-03-08,New
+C0225,Nandini Rao,nandinirao225@example.com,+919955829012,Beng@luru,Karnataka,2026-06-06,
+C0226,Ananya Chowdhury,ananyachowdhury226@example.com,+918131098613,Coimbatore,Tamil Nadu,2023-10-16,Regular
+C0227,Ishita Rao,ishitarao227@example.com,+917372322277,Hyderabad,Telangana,2023-12-10,Premium
+C0228,Rahul Iyer,rahuliyer228@example.com,+916048943839,Hyderabad,Telangana,2024-06-27,New
+C0229,Rohan Rao,rohanrao229@example.com,+917102337464,Chennai,Tamil Nadu,2023-08-10,Premium
+C0230,Diya Singh,diyasingh230@example.com,+917882141157,Vijayawada,Andhra Pradesh,2025-05-09,New
+C0231,Kavya Chowdhury,kavyachowdhury231@example.com,+917626558140,Mumbai,Maharashtra,2024-12-20,Premium
+C0232,Ananya Nair,ananyanair232@example.com,+918059390655,Mumbai,Maharashtra,2026-03-29,Premium
+C0233,Meera Iyer,meeraiyer233@example.com,+916316579418,Chennai,Tamil Nadu,2023-03-10,Regular
+C0234,Rahul Verma,rahulverma234@example.com,+916449790661,Vijayawada,Andhra Pradesh,2023-06-01,Regular
+C0235,Aditya Kumar,adityakumar235@example.com,+919143852021,Bengaluru,Karnataka,2023-06-03,Premium
+C0236,Rahul Das,rahuldas236@example.com,+918635584024,Hyderabad,Telangana,2025-09-15,Premium
+C0237,Neha Naidu,nehanaidu237@example.com,+916708657549,Vijayawada,Andhra Pradesh,2026-05-28,Regular
+C0238,Diya Reddy,diyareddy238@example.com,,Bengaluru,Karnataka,2024-02-25,New
+C0239,Pooja Mishra,poojamishra239@example.com,+919975308329,Mumbai,Maharashtra,2026-01-11,Regul@r
+C0240,SANA PATEL,sanapatel240@example.com,+916411955771,Visakhapatnam,Andhra Pradesh,2023-04-12,Regular
+C0241,Pooja Nair,poojanair241@example.com,+918108606793,Coimbatore,Tamil Nadu,2023-11-11,New
+C0242,Aarav Singh,aaravsingh242@example.com,+916376360931,Pune,Maharashtra,2024-08-26,Premium
+C0243,Kavya Patel,kavyapatel243@example.com,+916416555576,Coimbatore,Tamil Nadu,2023-02-22,New
+C0244,Sana Reddy, sanareddy244@example.com ,+918033970459,Bengaluru,Karnataka,2023-08-25,Regular
+C0245,Kavya Iyer,kavyaiyer245@example.com,+919843469524,Mumbai,Maharashtra,2026-09-15,Regular
+C0246,Pooja Singh,poojasingh246@example.com,+916794058803,Hyderabad,Telangana,2025-01-29,Regular
+C0247,Meera Iyer,meeraiyer247@example.com,+916191628232,Pune,Maharashtra,2024-06-23,Regular
+C0248,Kiran Patel,kiranpatel248@example.com,+919595225887,Delhi,Delhi,2024-07-04,Premium
+C0249,Vikram Joshi,vikramjoshi249@example.com,+918991319958,Vijayawada,Andhra Pradesh,2026-09-28,New
+C0250,Priya Joshi,priyajoshi250@example.com,+918325505783,Hyderabad,Telangana,2025-04-27,Premium
+C0251,Pooja Sharma,poojasharma251@example.com,+919611196345,Chennai,Tamil Nadu,2025/03/03,Premium
+C0252,Pooja Naidu,poojanaidu252@example.com,+919723281419,Mumbai,Maharashtra,2025-08-30,Premium
+C0253,Kavya Verma,kavyaverma253@example.com,+916339109365,Chennai,Tamil Nadu,2025-03-19,Premium
+C0254,Manoj Das,manojdas254@example.com,+919867425036,vijayawada,Andhra Pradesh,2025-11-24,Premium
+C0255, Vikram Reddy ,vikramreddy255@example.com,+919252100938,Coimbatore,Tamil Nadu,2025-07-08,New
+C0256,Arjun Joshi,arjunjoshi256@example.com,+916827752234,Bengaluru,Karnataka,2023-09-16,New
+C0257,Rohan Naidu,rohannaidu257@example.com,+917869999754,Mumbai,Maharashtra,2024-02-18,Premium
+C0258,Nandini Verma,nandiniverma258@example.com,+917373313591,,Karnataka,2023-05-18,New
+C0259,Pooja Singh,poojasingh259@example.com,+918371054709,Mumbai,Maharashtra,10-29-2024,Regular
+C0260,varun chowdhury,varunchowdhury260@example.com,+919751509023,,West Bengal,2023-01-26,Premium
+C0261, Sai Gupta ,saigupta261@example.com,+919357314353,Coimbatore,Tamil Nadu,2025-05-09,New
+C0262,Vikram Kumar,vikramkumar262@example.com,+918433502391,Mumbai,Maharashtra,2026-04-19,Premium
+C0263,Ananya Das, ananyadas263@example.com ,+919348118981,Hyderabad,Telangana,2023-07-26,Regular
+C0264,Priya Chowdhury,priyachowdhury264@example.com,+917764759274,Kolkata,West Bengal,2024-06-24,Regular
+C0265,Sai Das,saidas265@example.com,+918031719772,DELHI,Delhi,2023-03-18,New
+C0266,Aditya Kumar,adityakumar266@example.com,+918655339870,Visakhapatnam,Andhra Pradesh,2026-05-31,Premium
+C0267,Diya Singh,diyasingh267@example.com,+919820692142,Mumbai,Maharashtra,2024-11-09,Premium
+C0268,Diya Mishra,diyamishra268@example.com,+918041046587,,Tamil Nadu,07-04-2024,Regular
+C0269,Rahul Nair,rahulnair269@example.com,+919408709637,Vijayawada,Andhra Pradesh,2024-09-12,Regular
+C0270,Kavya Nair,kavyanair270@example.com,+918990082548,Visakhapatnam,Andhra Pradesh,07-21-2023,New
+C0271,Sana Mishra,sanamishra271@example.com,+917903145590,Bengaluru,Karnataka,2024-10-19,Regular
+C0272,Nandini Naidu,nandininaidu272@example.com,+916383484123,Mumbai,Maharashtra,2024-01-20,Regular
+C0273,Neha Mishra,nehamishra273@example.com,+918080741273,Chennai,Tamil Nadu,2025-11-23,Regular
+C0274,Manoj Joshi,manojjoshi274@example.com,+916682781467,,Andhra Pradesh,2023-05-15, Regular 
+C0275,Aditya Kumar,adityakumar275@example.com,+919352292520,Kolkata,West Bengal,2025-12-09,Premium
+C0276, Meera Patel ,meerapatel276@example.com,+919758871860,Vijayawada,Andhra Pradesh,2024-02-16,New
+C0277,Diya Iyer,diyaiyer277@example.com,+916217150457,Chennai,Tamil Nadu,2025-01-08,Premium
+C0278,Kiran Rao,kiranrao278@example.com,+919536932597,Chennai,Tamil Nadu,2025-08-08,Premium
+C0279,Ananya Naidu,ananyanaidu279@example.com,+916131267917,Mumbai,Maharashtra,2024-05-10,Regular
+C0280,Nandini Iyer,nandiniiyer280@example.com,+916762716154,Delhi,Delhi,08-29-2025,Premium
+C0281,Priya Rao, priyarao281@example.com ,+916702285630,Kolkata,West Bengal,13/06/2024,Premium
+C0282,Sana Sharma,sanasharma282@example.com,+917660286914,Hyderabad,Telangana,2023-04-12,New
+C0283,Arjun Nair,arjunnair283@example.com,+916950695647,Coimbatore,Tamil Nadu,2026-08-18,New
+C0284,Kiran Naidu,kirannaidu284@example.com,+917758820024,Chennai,Tamil Nadu,2025-11-17,New
+C0285,Kavya Chowdhury,kavyachowdhury285@example.com,+916568284681,Vijayawada,Andhra Pradesh,2026-08-18,New
+C0286,Aarav Patel,aaravpatel286@example.com,+917084008690,Coimbatore,Tamil Nadu,2026-05-30,Regular
+C0287,Neha Chowdhury,nehachowdhury287@example.com,+917616949739,Visakhapatnam,Andhra Pradesh,2024-12-15,Regular
+C0288,Arjun Iyer,arjuniyer288@example.com,+917297703275,Visakhapatnam,Andhra Pradesh,2026-10-18,Premium
+C0289,Aditya Das,adityadas289@example.com,+916439427140,Coimbatore,Tamil Nadu,2023/01/16,Premium
+C0290,Pooja Naidu,poojanaidu290@example.com,+918550233647,Pune,Maharashtra,2026-06-01,Regular
+C0291,Ananya Iyer,ananyaiyer291@example.com,+916274178050,Visakhapatnam,Andhra Pradesh,2024-11-19,Regular
+C0292,Kiran Verma,kiranverma292@example.com,+918818012241,Pune,Maharashtra,2026-08-27,Regular
+C0293,Vikram Gupta,vikramgupta293@example.com,+919287687478,Chennai,Tamil Nadu,2024-05-07,New
+C0294,Aditya Naidu,adityanaidu294@example.com,+917372610291,Coimbatore,Tamil Nadu,2026/10/26,New
+C0295,Kavya Verma, kavyaverma295@example.com ,+917114227340,Vijayawada,Andhra Pradesh,2025-05-07,regular
+C0296,Diya Das,diyadas296@example.com,+919041133003,Mumbai,Maharashtra,2026-03-17,New
+C0297,Ishita Naidu,ishitanaidu297@example.com,+918296240256,Pune,Maharashtra,2026-07-31,Regular
+C0298, Manoj Verma ,manojverma298@example.com,+919631048029,Pune ,Maharashtra,2023-12-15,Premium
+C0299,Meera Verma,meeraverma299@example.com,+916419201975,Kolkata,West Bengal,2025-08-22,
+C0300,Pooja Joshi,poojajoshi300@example.com,+919919693525,Visakhapatnam,Andhra Pradesh,2024-01-10,Premium
+C0301,Rohan Patel,rohanpatel301@example.com,+917525930586,Pune,Maharashtra,2024-04-02,Premium
+C0302,Neha Joshi,nehajoshi302@example.com,+919808964060,Visakhapatnam,Andhra Pradesh,2024-11-09,Regular
+C0303,Sai Verma,saiverma303@example.com,+917991836726,Visakhapatnam,Andhra Pradesh,2023-08-30,Regular
+C0304,Sai Das,saidas304@example.com,+918665691647,Vijayawada,Andhra Pradesh,2023-05-26,Regular
+C0305,Manoj Reddy,manojreddy305@example.com,+919725874491,Chennai,Tamil Nadu,2026-10-26,Regular
+C0306,Sana Singh,sanasingh306@example.com,+916232194392,Kolkata,West Bengal,2023-11-05,New
+C0307,Rahul Singh,rahulsingh307@example.com,,Chennai,Tamil Nadu,2025-07-26,New
+C0308,Meera Joshi,meerajoshi308@example.com,+916347082594,Pune,Maharashtra,2025-09-25,Regular
+C0309,Rahul Naidu,rahulnaidu309@example.com,+916249166485,Bengaluru,Karnataka,2023-01-10,
+C0310,Arjun Joshi,arjunjoshi310@example.com,+919322338756,Visakhapatnam,Andhra Pradesh,2023-12-12,Premium
+C0311,Kavya Joshi,kavyajoshi311@example.com,+919279504577,Bengaluru,Karnataka,2023-06-30,New
+C0312,Neha Naidu,nehanaidu312@example.com,+917844300709,Coimbatore,Tamil Nadu,2025-04-06,Regular
+C0313,Aditya Sharma,adityasharma313@example.com,+916162028997,Delhi,Delhi,2025-12-29,New
+C0314,Aarav Chowdhury,aaravchowdhury314@example.com,+917383894864,Pune,Maharashtra,2025-12-23,New
+C0315,Aarav Naidu,aaravnaidu315@example.com,+919150801944,Vijayawada,Andhra Pradesh,2024-05-24,
+C0316,Sana Kumar, sanakumar316@example.com ,+916441128454,Pune,Maharashtra,2025-02-24,Premium
+C0317,Sana Kumar, sanakumar317@example.com ,+916280405602,Coimbatore,Tamil Nadu,04-04-2023,Regular
+C0318,varun mishra,varunmishra318@example.com,+918234621711,Visakhapatnam,Andhra Pradesh,2026-05-06,Premium
+C0319,Neha Chowdhury,nehachowdhury319@example.com,+918949698295,Pune,Maharashtra,2023-10-02,Regular
+C0320,Priya Joshi,priyajoshi320@example.com,,Delhi,Delhi,2023-12-04,Regular
+C0321,Ishita Patel,ishitapatel321@example.com,+919123166308,Vijayawada,Andhra Pradesh,2023-09-26,New
+C0322,Sai Gupta,saigupta322@example.com,+916725783958,Vijayawada,Andhra Pradesh,2023-09-10,Regular
+C0323,Aditya Chowdhury,adityachowdhury323@example.com,+918750158124,Vijayawada,Andhra Pradesh,2024-06-07,Premium
+C0324,Diya Das,diyadas324@example.com,+916205988231,Coimbatore,Tamil Nadu,2026-09-17,New
+C0325,Diya Mishra,diyamishra325@example.com,+916497313534,Vijayawada,Andhra Pradesh,2025/05/03,
+C0326,Ananya Gupta,ananyagupta326@example.com,+917085502712,Mumbai,Maharashtra,2025-08-29,Premium
+C0327,Arjun Mishra,arjunmishra327@example.com,+918945230984,Bengaluru,Karnataka,2026-07-14,New
+C0328,Neha Naidu, nehanaidu328@example.com ,+916433705141,Visakhapatnam,Andhra Pradesh,2026-09-18,Premium
+C0329,Nandini Das,nandinidas329@example.com,+919009596757,Visakhapatnam,Andhra Pradesh,2023-10-08,Regular
+C0330,Manoj Mishra,manojmishra330@example.com,+918652992543,HYDERABAD,Telangana,2023-08-30,Regular
+C0331,Ananya Iyer,ananyaiyer331@example.com,+916853180912,Hyderabad,Telangana,2026-06-01,New
+C0332,Manoj Patel,manojpatel332@example.com,+917537262560,Visakhapatnam,Andhra Pradesh,2025/04/19,Regular
+C0333,Diya Gupta,diyagupta333@example.com,+918131827254,Bengaluru,Karnataka,2024-03-01,Premium
+C0334,Rahul Patel, rahulpatel334@example.com ,+916011759631,Delhi,Delhi,2023-01-27,Premium
+C0335,Ananya Nair,ananyanair335@example.com,+918465967350,Hyderabad,Telangana,2026-10-02,Regular
+C0336,Rohan Joshi,rohanjoshi336@example.com,+918197757742,Bengaluru,Karnataka,2023-06-03,Premium
+C0337,Kiran Naidu,kirannaidu337@example.com,+916992825867,Hyderabad,Telangana,2025-07-24,Regular
+C0338,Varun Sharma,varunsharma338@example.com,+916428676004,Visakhapatnam,Andhra Pradesh,2023-12-24,New
+C0339,Priya Joshi,priyajoshi339@example.com,+918906690116,Visakhapatnam,Andhra Pradesh,2024-10-02,Regular
+C0340,Ananya Nair, ananyanair340@example.com ,+919256461381,Hyderabad,Telangana,2023-04-04,New
+C0341,Meera Rao,meerarao341@example.com,+917535568489,Bengaluru,Karnataka,2025-06-15,Premium
+C0342,ROHAN RAO,rohanrao342@example.com,+919500244968,Vis@kh@p@tn@m,Andhra Pradesh,2024-12-02,New
+C0343,Aditya Singh,adityasingh343@example.com,+917960818751,Hyderabad,Telangana,2024-07-10,Regular
+C0344,Neha Naidu,nehanaidu344@example.com,+919805873096,Delhi,Delhi,2023-12-08,New
+C0345,Diya Nair,diyanair345@example.com,+916684598046,Bengaluru,Karnataka,2023-08-01,Regular
+C0346,Kavya Joshi,kavyajoshi346@example.com,,Coimbatore,Tamil Nadu,2026-10-21,Regular
+C0347,Nandini Singh,nandinisingh347@example.com,+919346485166,Bengaluru,Karnataka,2025-01-04,Premium
+C0348, Vikram Iyer ,vikramiyer348@example.com,+919953079243,Vijayawada,Andhra Pradesh,2025-09-26,New
+C0349,Varun Sharma,varunsharma349@example.com,+916272026241,Mumbai,Maharashtra,2024/06/19,Premium
+C0350,Aarav Mishra,aaravmishra350@example.com,+919729458718,Pune,Maharashtra,20/10/2026,Premium
+C0351,Sai Patel,saipatel351@example.com,+918876959590,Coimbatore,Tamil Nadu,2024-11-23,Premium
+C0352,Nandini Reddy,nandinireddy352@example.com,+917859067602,Kolkata,West Bengal,2026-09-17,Premium
+C0353,Kavya Rao,kavyarao353@example.com,+918850615512,Chennai,Tamil Nadu,2026-10-17,Premium
+C0354,Vikram Nair,vikramnair354@example.com,+919549523407,Mumbai,Maharashtra,2026-02-17,Premium
+C0355,Aarav Naidu,aaravnaidu355@example.com,+916673997936,Vijayawada,Andhra Pradesh,2025-11-01,Regular
+C0356,Meera Reddy,meerareddy356@example.com,+919227367284,Delhi,Delhi,2025-10-03,Regular
+C0357,Rahul Verma,rahulverma357@example.com,+916216254664,Chennai,Tamil Nadu,2025-11-04,New
+C0358,Aditya Singh,adityasingh358@example.com,+919509431976,Kolkata,West Bengal,2024-04-26,New
+C0359,Varun Joshi,varunjoshi359@example.com,+918461166285,Delhi,Delhi,2025-07-06,New 
+C0360,Varun Rao,varunrao360@example.com,+916509842017,Delhi,Delhi,2025-10-15,Premium
+C0361,Ananya Singh,ananyasingh361@example.com,+917770980600,Vijayawada,Andhra Pradesh,2023-03-15,Premium
+C0362,Aarav Nair,,+916390393407,Kolkata,West Bengal,2026-05-22,Premium
+C0363,Manoj Gupta,manojgupta363@example.com,+916888419332,Visakhapatnam,Andhra Pradesh,2026-09-02,Premium
+C0364,Rahul Rao,rahulrao364@example.com,+919544683724,Delhi,Delhi,2023-04-22,New
+C0365,Rahul Gupta,rahulgupta365@example.com,+919296028351,Delhi,Delhi,2026-06-23,Premium
+C0366,Priya Mishra,priyamishra366@example.com,+917943612110,Delhi,Delhi,2023-08-22,New
+C0367,Aarav Rao,aaravrao367@example.com,+917525310290,Chennai,Tamil Nadu,2026-07-21,Regular
+C0368,Manoj Rao,manojrao368@example.com,+919015479599,Kolkata,West Bengal,2023-08-06,
+C0369,Kavya Kumar,kavyakumar369@example.com,+919529770169,Bengaluru,Karnataka,2025-04-18,New
+C0370,Nandini Patel,nandinipatel370@example.com,+916805492785,Visakhapatnam,Andhra Pradesh,2023-09-05,Regular
+C0371,Varun Nair,varunnair371@example.com,+919356175095,Chennai,Tamil Nadu,2024-01-26,Premium
+C0372,Ananya Joshi,,+917780136605,Pune,Maharashtra,2023-04-06,Premium
+C0373,Ananya Joshi,ananyajoshi373@example.com,+919830055793,Coimbatore,Tamil Nadu,2025-07-11,Regular
+C0374,Manoj Kumar,manojkumar374@example.com,+918142452709,Coimbatore,Tamil Nadu,2023-01-09,Premium
+C0375,Pooja Chowdhury,,+917858906417,Vijayawada,Andhra Pradesh,2026-04-13,Regular
+C0376,Meera Mishra,meeramishra376@example.com,+918484872186,Kolkata,West Bengal,2023-12-22,Premium
+C0377,Ananya Singh,ananyasingh377@example.com,+918824034657,Bengaluru,Karnataka,2026-05-14,Premium
+C0378,Manoj Chowdhury,,+917652113468,Pune,Maharashtra,05-07-2025,Premium
+C0379, Kiran Singh ,kiransingh379@example.com,+917472567340,Chennai,Tamil Nadu,2024-08-25,Regular
+C0380,Vikram Singh,vikramsingh380@example.com,+918587822801,Bengaluru,Karnataka,2025-11-15,Regular
+C0381, Rahul Mishra ,rahulmishra381@example.com,+919164611982,Kolkata,West Bengal,2026-02-07,Premium
+C0382,Arjun Patel,arjunpatel382@example.com,+918680779364,Chennai,Tamil Nadu,2024-08-18,Premium
+C0383,Vikram Mishra,vikrammishra383@example.com,+918792099745,Pune,Maharashtra,2023-12-31,Premium
+C0384,Rahul Mishra,rahulmishra384@example.com,+916495661785,Kolkata,West Bengal,2024-12-22,Premium
+C0385,Sai Das,saidas385@example.com,+918865418497,Delhi,Delhi,2025-05-04,Premium
+C0386,Sana Chowdhury,sanachowdhury386@example.com,+919639130492,Kolkata,West Bengal,15/05/2025,New
+C0387,Ananya Sharma,ananyasharma387@example.com,+917635825546,Kolkata,West Bengal,2023-10-25,New
+C0388,Arjun Verma,arjunverma388@example.com,+919222020108,Vijayawada,Andhra Pradesh,2023-11-26,Regular
+C0389,Vikram Nair,,+916266428954,Visakhapatnam,Andhra Pradesh,2024-08-27,New
+C0390, Diya Rao ,diyarao390@example.com,+919496215976,Kolkata,West Bengal,2025-07-15,New
+C0391,Pooja Nair,poojanair391@example.com,+916963392891,Coimbatore,Tamil Nadu,2026-08-18,Premium
+C0392, Ishita Gupta ,ishitagupta392@example.com,+919368573654,Mumbai,Maharashtra,2024-08-12,Premium
+C0393,Aditya Singh,adityasingh393@example.com,+917789138357,Vijayawada,Andhra Pradesh,2024-10-02,
+C0394,Aarav Mishra,aaravmishra394@example.com,+917079501936,Vijayawada,Andhra Pradesh,20/02/2024,Premium
+C0395,Ishita Chowdhury,,,Delhi,Delhi,2026-08-19,Regular
+C0396,Pooja Mishra,poojamishra396@example.com,+918591527330,Coimbatore,Tamil Nadu,2024/02/07,Premium
+C0397,Sana Iyer,sanaiyer397@example.com,+916762038402,Chennai,Tamil Nadu,2026-10-30,New
+C0398,Meera Mishra,meeramishra398@example.com,+918206955437,Bengaluru,Karnataka,2023-09-02,Regular
+C0399,Neha Verma,nehaverma399@example.com,+918390572890,Vijayawada,Andhra Pradesh,2024-06-25,New
+C0400,Sai Nair,sainair400@example.com,+917095286033,Bengaluru,Karnataka,2023-01-12,Regular
+C0401,Vikram Sharma,vikramsharma401@example.com,+916660150996,Delhi,Delhi,2024-10-22,
+C0402,Nandini Nair,nandininair402@example.com,+918842796831,Vijayawada,Andhra Pradesh,2024-09-08,Regular
+C0403,Pooja Rao, poojarao403@example.com ,+916313020613,Coimbatore,Tamil Nadu,2024-10-12,Premium
+C0404,Meera Gupta,meeragupta404@example.com,+916292815703,Chennai,Tamil Nadu,2025-10-31,New
+C0405,Pooja Gupta,poojagupta405@example.com,+917732663107,Mumbai,Maharashtra,2023-07-08,Regular
+C0406,Arjun Naidu,arjunnaidu406@example.com,+917425428846,Chennai,Tamil Nadu,2024-11-09,Regular
+C0407,Arjun Joshi,,+918655494969,Visakhapatnam,Andhra Pradesh,2025-12-22,Regular
+C0408,Aarav Reddy,aaravreddy408@example.com,+918873068834,Kolkata,West Bengal,2024-12-09,Regular
+C0409,NANDINI CHOWDHURY,nandinichowdhury409@example.com,+918667740351,Chennai,Tamil Nadu,2024-05-14,New
+C0410,Aditya Chowdhury,adityachowdhury410@example.com,+919419681228,Pune,Maharashtra,2023-08-21,Regular
+C0411,pooja mishra,poojamishra411@example.com,+917214741296,Visakhapatnam,Andhra Pradesh,2023-02-20,Premium
+C0412,Manoj Joshi,manojjoshi412@example.com,+918185002745,Pune,Maharashtra,2025-07-01,Regular
+C0413,Sana Chowdhury,sanachowdhury413@example.com,+918798292304,Vijayawada,Andhra Pradesh,2024-01-30,Regular
+C0414,Rohan Reddy,rohanreddy414@example.com,+916718955214,Kolkata,West Bengal,2026-01-06,Premium
+C0415,Rohan Patel,rohanpatel415@example.com,+918879067453,Vijayawada,Andhra Pradesh,2026-07-13,New
+C0416,Ananya Patel,ananyapatel416@example.com,+918309636755,Mumbai,Maharashtra,2025-06-10,Premium
+C0417,Vikram Sharma,vikramsharma417@example.com,+917972357370,Hyderabad,Telangana,2024-11-10,
+C0418,Rohan Sharma,rohansharma418@example.com,+916764470510,Hyderabad,Telangana,2024-05-30,Premium
+C0419,Sai Nair,sainair419@example.com,+916977730531,Hyderabad,Telangana,2024-06-13,Regular
+C0420,Varun Naidu,varunnaidu420@example.com,+917737091024,Mumbai,Maharashtra,2025-06-05,Regular
+C0421,Aditya Naidu,adityanaidu421@example.com,+916508119378,Vijayawada,Andhra Pradesh,2025-12-31,New
+C0422,Rohan Joshi,rohanjoshi422@example.com,+919203835290,,Tamil Nadu,2026-04-14,
+C0423,Priya Chowdhury,priyachowdhury423@example.com,+918159668272,Hyderabad,Telangana,2023-08-06,Regular
+C0424,Nandini Reddy, nandinireddy424@example.com ,+917209108201,Visakhapatnam,Andhra Pradesh,2025-06-15,Regular
+C0425,Aarav Iyer,aaraviyer425@example.com,+916671404204,Mumbai,Maharashtra,2025-12-28,New
+C0426,Aditya Joshi,adityajoshi426@example.com,+919425170310,Bengaluru,Karnataka,2026-01-22,Regular
+C0427, Sana Naidu ,sananaidu427@example.com,+919809542002,bengaluru,Karnataka,2026/08/19,Regular
+C0428,Pooja Nair,poojanair428@example.com,+918384006407,Vijayawada,Andhra Pradesh,2023-10-17,New
+C0429, Aarav Das ,aaravdas429@example.com,+918562613232,Vijayawada,Andhra Pradesh,2025-03-18,Premium
+C0430,Rohan Verma,rohanverma430@example.com,+916902170293,Kolkata,West Bengal,2024-12-05,New
+C0431,Manoj Kumar,manojkumar431@example.com,,Mumbai,Maharashtra,2024-01-12,NEW
+C0432,Kiran Patel,kiranpatel432@example.com,+916492300084,Coimbatore,Tamil Nadu,2024-01-07,Premium
+C0433,Diy@ N@ir,diyanair433@example.com,+919225700031,Coimbatore,Tamil Nadu,2026-01-29,Regular
+C0434,Rohan Verma,rohanverma434@example.com,+918884866198,Kolkata,West Bengal,2023-05-18,Regular
+C0435,Arjun Mishra,arjunmishra435@example.com,+918493639344,Hyderabad,Telangana,2025-09-24,Regular
+C0436,Vikram Naidu,vikramnaidu436@example.com,+918815235019,,Maharashtra,25/04/2024,New
+C0437,Nandini Reddy,nandinireddy437@example.com,+919865979921,Visakhapatnam,Andhra Pradesh,2024-02-01,Regular
+C0438,Varun Rao,varunrao438@example.com,+918647170586,Delhi,Delhi,2026-09-12,Regular
+C0439,Vikram Das,vikramdas439@example.com,+918434653305,Coimbatore,Tamil Nadu,2025-01-16,regular
+C0440,Meera Sharma,meerasharma440@example.com,+917345247256,Mumbai,Maharashtra,2024-05-19,New
+C0441,Kiran Nair,kirannair441@example.com,+917543980627,Mumbai,Maharashtra,2023-10-03,Premium
+C0442,Kavya Iyer,kavyaiyer442@example.com,+917912797925,Pune,Maharashtra,2025-01-04,Regular
+C0443,Pooja Reddy,poojareddy443@example.com,+916754927096,Delhi,Delhi,2026-08-15,
+C0444,Kiran Nair,kirannair444@example.com,+919549548567,Hyderabad,Telangana,2023-10-14,Premium
+C0445,Kiran Mishra,kiranmishra445@example.com,+919806783398,Chennai,Tamil Nadu,2026/07/07,New
+C0446,Aarav Nair,aaravnair446@example.com,+918178314265,Hyderabad,Telangana,17/07/2026,New
+C0447,Sai Singh,saisingh447@example.com,+919303689934,Coimbatore,Tamil Nadu,04-23-2026,New
+C0448,Pooja Verma,poojaverma448@example.com,+918334182974,Vijayawada,Andhra Pradesh,2026-01-10,Regular
+C0449,Priya Singh,priyasingh449@example.com,+916959094724,Bengaluru,Karnataka,2026-04-22,Premium
+C0450,Vikram Iyer,vikramiyer450@example.com,,Vis@kh@p@tn@m,Andhra Pradesh,2025-11-11,New
+C0451,Priya Gupta,,+916045490921,Mumbai,Maharashtra,2026-09-19,New
+C0452,Meera Joshi, meerajoshi452@example.com ,+918208200227,Coimbatore,Tamil Nadu,2023-10-15,Regular
+C0453,Meera Das,meeradas453@example.com,+918430146316,Bengaluru,Karnataka,2026-09-12,New
+C0454,Priya Sharma,priyasharma454@example.com,+916939820934,Delhi,Delhi,2025-09-25,New
+C0455,Kiran Rao,kiranrao455@example.com,+917005102559,Hyderabad,Telangana,2023/03/29,Premium
+C0456,Manoj Chowdhury,manojchowdhury456@example.com,+919399296772,,Tamil Nadu,2025-01-09,Regular
+C0457, Varun Chowdhury ,varunchowdhury457@example.com,+916199447370,Delhi,Delhi,2023-03-23,Premium
+C0458,Ananya Mishra,ananyamishra458@example.com,+918239279558,Pune,Maharashtra,2026-07-21,Regular
+C0459,Sai Gupta,saigupta459@example.com,+918448819206,Visakhapatnam,Andhra Pradesh,2023-12-23,Regular
+C0460,Priya Das,priyadas460@example.com,+918806059083,,Maharashtra,2023-06-09,Premium
+C0461,Aditya Chowdhury,adityachowdhury461@example.com,+916957345013,Visakhapatnam,Andhra Pradesh,2025-11-23,Regular
+C0462,Priya Iyer,priyaiyer462@example.com,+919404437849,Pune,Maharashtra,2025-09-14,Premium
+C0463,Manoj Chowdhury,manojchowdhury463@example.com,+916596864325,Vijayawada,Andhra Pradesh,2025-06-19,New
+C0464,Rohan Gupta,rohangupta464@example.com,+918763712703,Chennai,Tamil Nadu,2024-07-29,New
+C0465,Meera Kumar,meerakumar465@example.com,+917555735702,Bengaluru,Karnataka,2026-05-17,Premium
+C0466,Ishita Singh,ishitasingh466@example.com,+919483959915,Hyderabad,Telangana,2024-11-07,Premium
+C0467,Kavya Naidu,kavyanaidu467@example.com,+918056493243,Hyderabad,Telangana,2025-09-08,New
+C0468,Meera Naidu,meeranaidu468@example.com,+919579275417,Coimbatore,Tamil Nadu,2025-04-21,New
+C0469,Diya Kumar,diyakumar469@example.com,,Chennai,Tamil Nadu,2026-04-28,New
+C0470,MANOJ SHARMA,manojsharma470@example.com,+919825946852,,Karnataka,2026-03-18,New
+C0471,Meera Verma,meeraverma471@example.com,+919961879157,Vijayawada,Andhra Pradesh,04/01/2024,Premium
+C0472,Nandini Das,nandinidas472@example.com,+918738568701,,Maharashtra,2023-02-08,Premium
+C0473,Rohan Patel,rohanpatel473@example.com,,Visakhapatnam,Andhra Pradesh,2026-05-27,Regular
+C0474, Meera Patel ,meerapatel474@example.com,+919566384410,Delhi,Delhi,2025-04-21,Premium
+C0475,Sai Nair,sainair475@example.com,+919296344958,Bengaluru,Karnataka,08/01/2024,Premium
+C0476,Kiran Kumar,kirankumar476@example.com,+919110358607,Kolkata,West Bengal,2024-12-02,Regular
+C0477,Sai Reddy,saireddy477@example.com,+916987042690,Coimbatore,Tamil Nadu,2025-02-13,Regular
+C0478,Ananya Sharma,ananyasharma478@example.com,+916869080406,Bengaluru,Karnataka,2025-12-06,Premium
+C0479,Vikram Das,vikramdas479@example.com,+916413599241,Mumbai,Maharashtra,2023-12-30,Regular
+C0480,Nandini Sharma,nandinisharma480@example.com,+919769918874,Coimbatore,Tamil Nadu,2025-12-24,Premium
+C0481,Rohan Iyer,rohaniyer481@example.com,+918832069709,Hyderabad,Telangana,2023-09-24,Premium
+C0482,Aarav Chowdhury,aaravchowdhury482@example.com,+919328043118,Kolkata,West Bengal,2026-10-21,Premium
+C0483,Manoj Singh,manojsingh483@example.com,+917590759039,Mumbai,Maharashtra,2023-03-30,Premium
+C0484,Neha Patel,nehapatel484@example.com,+919445853096,Kolkata,West Bengal,2025-09-14, Regular 
+C0485,Sai Joshi,saijoshi485@example.com,,Pune,Maharashtra,2026-03-25,New
+C0486,Vikram Verma,vikramverma486@example.com,+918049305985,Mumbai,Maharashtra,2024-04-21,New
+C0487,Nandini Chowdhury,nandinichowdhury487@example.com,+918335306968,Visakhapatnam,Andhra Pradesh,2025-04-16,Regular
+C0488,Aarav Mishra, aaravmishra488@example.com ,+919193933871,Chennai,Tamil Nadu,2023-01-15,Premium
+C0489,Ananya Gupta,ananyagupta489@example.com,+916030898225,Kolkata,West Bengal,2025-02-07,Premium
+C0490,Rahul Singh,rahulsingh490@example.com,+917555936898,Chennai,Tamil Nadu,2023-08-07,NEW
+C0491,Sai Verma,saiverma491@example.com,+917122287361,Mumbai,Maharashtra,2026-01-02,Regular
+C0492,Priya Das,priyadas492@example.com,+917183523503,Coimbatore,Tamil Nadu,2026-10-25,Regular
+C0493,Neha Gupta,nehagupta493@example.com,+919366345605,Chennai,Tamil Nadu,2026-02-15,Regular
+C0494,Priya Gupta,priyagupta494@example.com,+918383326135,Bengaluru,Karnataka,2025-09-17,Regular
+C0495,Sai Rao,sairao495@example.com,,Visakhapatnam,Andhra Pradesh,2025-03-26,Premium
+C0496,Ananya Mishra,,+916986860232,Bengaluru,Karnataka,2025-07-03,Premium
+C0497,Ananya Patel,ananyapatel497@example.com,+918183318911,Bengaluru,Karnataka,2025-03-31,Regular
+C0498,Nandini Mishra,nandinimishra498@example.com,+918940181914,Kolkata,West Bengal,2023-04-17,New
+C0499,Aarav Joshi,aaravjoshi499@example.com,,MUMBAI,Maharashtra,2023-10-25,Regular
+C0500,Neha Reddy,nehareddy500@example.com,+916275223478,Coimbatore,Tamil Nadu,2024-06-22,New
+C0191,Ishita Reddy,ishitareddy191@example.com,+917984460654,Kolkata,West Bengal,2023-07-28,New
+C0268,Diya Mishra,diyamishra268@example.com,+918041046587,,Tamil Nadu,07-04-2024,Regular
+C0458,Ananya Mishra,ananyamishra458@example.com,+918239279558,Pune,Maharashtra,2026-07-21,Regular
+C0264,Priya Chowdhury,priyachowdhury264@example.com,+917764759274,Kolkata,West Bengal,2024-06-24,Regular
+C0160,Sai Kumar,saikumar160@example.com,+917579206999,Delhi,Delhi,2023-11-19,Regular
+C0462,Priya Iyer,priyaiyer462@example.com,+919404437849,Pune,Maharashtra,2025-09-14,Premium
+C0465,Meera Kumar,meerakumar465@example.com,+917555735702,Bengaluru,Karnataka,2026-05-17,Premium
+C0059,Sai Joshi,saijoshi59@example.com,+917041204430,delhi,Delhi,2024-10-29,Regular
+C0358,Aditya Singh,adityasingh358@example.com,+919509431976,Kolkata,West Bengal,2024-04-26,New
+C0184,Ananya Kumar,ananyakumar184@example.com,+917930874468,Bengaluru,Karnataka,08-12-2025,Regular
+C0262,Vikram Kumar,vikramkumar262@example.com,+918433502391,Mumbai,Maharashtra,2026-04-19,Premium
+C0447,Sai Singh,saisingh447@example.com,+919303689934,Coimbatore,Tamil Nadu,04-23-2026,New

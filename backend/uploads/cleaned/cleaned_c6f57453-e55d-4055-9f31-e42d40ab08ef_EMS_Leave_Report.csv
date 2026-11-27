@@ -1,0 +1,4 @@
+leave_id,employee_id,employee_name,type,start_date,end_date,reason,applied_date,status
+LV01,EMP003,Alice Smith,Sick,2026-06-15,2026-06-16,Flu recovery,2026-06-14,Approved
+LV02,EMP004,Bob Jones,Casual,2026-06-25,2026-06-26,Family event,2026-06-20,Pending
+LV03,EMP003,Alice Smith,Casual,2026-07-02,2026-07-05,Personal vacation,2026-06-21,Pending

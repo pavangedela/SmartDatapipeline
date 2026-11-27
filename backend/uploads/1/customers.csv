@@ -1,0 +1,101 @@
+customer_id,customer_name,email,city,state,signup_date,customer_segment
+CUST0001,Customer_001,customer001@example.com,Bangalore,Karnataka,2024-01-26,Corporate
+CUST0002,Customer_002,customer002@example.com,Pune,Maharashtra,2024-09-07,Regular
+CUST0003,Customer_003,customer003@example.com,Chennai,Tamil Nadu,2024-04-14,Corporate
+CUST0004,Customer_004,customer004@example.com,Bangalore,Karnataka,2025-08-27,Premium
+CUST0005,Customer_005,customer005@example.com,Hyderabad,Telangana,2024-01-31,Regular
+CUST0006,Customer_006,customer006@example.com,Vijayawada,Andhra Pradesh,2024-08-26,Corporate
+CUST0007,Customer_007,customer007@example.com,Hyderabad,Telangana,2025-07-28,Regular
+CUST0008,Customer_008,customer008@example.com,Delhi,Delhi,2024-08-13,Premium
+CUST0009,Customer_009,customer009@example.com,Pune,Maharashtra,2024-01-07,Regular
+CUST0010,Customer_010,customer010@example.com,Delhi,Delhi,2024-12-14,Premium
+CUST0011,Customer_011,customer011@example.com,Chennai,Tamil Nadu,2024-08-08,Premium
+CUST0012,Customer_012,customer012@example.com,Bangalore,Karnataka,2024-04-04,Premium
+CUST0013,Customer_013,customer013@example.com,Bangalore,Karnataka,2025-01-02,Premium
+CUST0014,Customer_014,customer014@example.com,Pune,Maharashtra,2024-02-14,Corporate
+CUST0015,Customer_015,customer015@example.com,Kochi,Kerala,2025-07-03,Regular
+CUST0016,Customer_016,customer016@example.com,Delhi,Delhi,2024-03-21,Corporate
+CUST0017,Customer_017,customer017@example.com,Pune,Maharashtra,2025-10-05,Corporate
+CUST0018,Customer_018,customer018@example.com,Mumbai,Maharashtra,2025-08-14,Regular
+CUST0019,Customer_019,customer019@example.com,Bangalore,Karnataka,2024-02-16,Corporate
+CUST0020,Customer_020,customer020@example.com,Vijayawada,Andhra Pradesh,2024-10-23,Regular
+CUST0021,Customer_021,customer021@example.com,Vijayawada,Andhra Pradesh,2024-04-13,Premium
+CUST0022,Customer_022,customer022@example.com,Pune,Maharashtra,2025-04-09,Corporate
+CUST0023,Customer_023,customer023@example.com,Mumbai,Maharashtra,2024-06-15,Premium
+CUST0024,Customer_024,customer024@example.com,Mumbai,Maharashtra,2024-08-02,Corporate
+CUST0025,Customer_025,customer025@example.com,Pune,Maharashtra,2025-11-30,Corporate
+CUST0026,Customer_026,customer026@example.com,Bangalore,Karnataka,2025-09-15,Corporate
+CUST0027,Customer_027,customer027@example.com,Chennai,Tamil Nadu,2025-06-30,Corporate
+CUST0028,Customer_028,customer028@example.com,Vijayawada,Andhra Pradesh,2024-06-16,Premium
+CUST0029,Customer_029,customer029@example.com,Delhi,Delhi,2024-10-03,Corporate
+CUST0030,Customer_030,customer030@example.com,Vijayawada,Andhra Pradesh,2024-11-28,Regular
+CUST0031,Customer_031,customer031@example.com,Vijayawada,Andhra Pradesh,2024-02-02,Premium
+CUST0032,Customer_032,customer032@example.com,Delhi,Delhi,2024-10-01,Regular
+CUST0033,Customer_033,customer033@example.com,Vijayawada,Andhra Pradesh,2025-08-03,Corporate
+CUST0034,Customer_034,customer034@example.com,Mumbai,Maharashtra,2024-08-05,Corporate
+CUST0035,Customer_035,customer035@example.com,Kochi,Kerala,2025-02-09,Corporate
+CUST0036,Customer_036,customer036@example.com,Kochi,Kerala,2024-05-26,Premium
+CUST0037,Customer_037,customer037@example.com,Chennai,Tamil Nadu,2024-09-09,Corporate
+CUST0038,Customer_038,customer038@example.com,Pune,Maharashtra,2025-08-21,Premium
+CUST0039,Customer_039,customer039@example.com,Delhi,Delhi,2025-01-05,Regular
+CUST0040,Customer_040,customer040@example.com,Chennai,Tamil Nadu,2025-06-05,Premium
+CUST0041,Customer_041,customer041@example.com,Bangalore,Karnataka,2024-02-18,Regular
+CUST0042,Customer_042,customer042@example.com,Chennai,Tamil Nadu,2025-10-04,Regular
+CUST0043,Customer_043,customer043@example.com,Delhi,Delhi,2025-09-02,Regular
+CUST0044,Customer_044,customer044@example.com,Delhi,Delhi,2025-01-25,Corporate
+CUST0045,Customer_045,customer045@example.com,Kochi,Kerala,2025-06-25,Premium
+CUST0046,Customer_046,customer046@example.com,Hyderabad,Telangana,2025-11-27,Corporate
+CUST0047,Customer_047,customer047@example.com,Bangalore,Karnataka,2025-11-29,Corporate
+CUST0048,Customer_048,customer048@example.com,Pune,Maharashtra,2025-10-18,Premium
+CUST0049,Customer_049,customer049@example.com,Bangalore,Karnataka,2024-10-27,Premium
+CUST0050,Customer_050,customer050@example.com,Chennai,Tamil Nadu,2025-04-09,Regular
+CUST0051,Customer_051,customer051@example.com,Pune,Maharashtra,2025-05-27,Regular
+CUST0052,Customer_052,customer052@example.com,Bangalore,Karnataka,2025-10-02,Premium
+CUST0053,Customer_053,customer053@example.com,Vijayawada,Andhra Pradesh,2024-06-05,Premium
+CUST0054,Customer_054,customer054@example.com,Chennai,Tamil Nadu,2025-07-06,Corporate
+CUST0055,Customer_055,customer055@example.com,Hyderabad,Telangana,2025-09-05,Premium
+CUST0056,Customer_056,customer056@example.com,Kochi,Kerala,2024-01-20,Regular
+CUST0057,Customer_057,customer057@example.com,Mumbai,Maharashtra,2024-11-10,Regular
+CUST0058,Customer_058,customer058@example.com,Hyderabad,Telangana,2024-09-03,Corporate
+CUST0059,Customer_059,customer059@example.com,Bangalore,Karnataka,2024-03-28,Corporate
+CUST0060,Customer_060,customer060@example.com,Kochi,Kerala,2024-03-11,Corporate
+CUST0061,Customer_061,customer061@example.com,Chennai,Tamil Nadu,2024-05-11,Corporate
+CUST0062,Customer_062,customer062@example.com,Kochi,Kerala,2025-07-16,Regular
+CUST0063,Customer_063,customer063@example.com,Pune,Maharashtra,2025-06-24,Corporate
+CUST0064,Customer_064,customer064@example.com,Delhi,Delhi,2024-08-04,Corporate
+CUST0065,Customer_065,customer065@example.com,Vijayawada,Andhra Pradesh,2024-11-15,Premium
+CUST0066,Customer_066,customer066@example.com,Mumbai,Maharashtra,2025-03-24,Corporate
+CUST0067,Customer_067,customer067@example.com,Kochi,Kerala,2024-05-03,Regular
+CUST0068,Customer_068,customer068@example.com,Vijayawada,Andhra Pradesh,2024-03-06,Premium
+CUST0069,Customer_069,customer069@example.com,Hyderabad,Telangana,2025-08-25,Corporate
+CUST0070,Customer_070,customer070@example.com,Vijayawada,Andhra Pradesh,2025-08-25,Regular
+CUST0071,Customer_071,customer071@example.com,Hyderabad,Telangana,2024-03-13,Corporate
+CUST0072,Customer_072,customer072@example.com,Hyderabad,Telangana,2024-08-22,Regular
+CUST0073,Customer_073,customer073@example.com,Hyderabad,Telangana,2024-12-04,Regular
+CUST0074,Customer_074,customer074@example.com,Vijayawada,Andhra Pradesh,2024-10-12,Corporate
+CUST0075,Customer_075,customer075@example.com,Kochi,Kerala,2024-08-07,Corporate
+CUST0076,Customer_076,customer076@example.com,Chennai,Tamil Nadu,2025-08-07,Corporate
+CUST0077,Customer_077,customer077@example.com,Kochi,Kerala,2024-09-05,Premium
+CUST0078,Customer_078,customer078@example.com,Delhi,Delhi,2024-07-13,Regular
+CUST0079,Customer_079,customer079@example.com,Bangalore,Karnataka,2025-11-05,Premium
+CUST0080,Customer_080,customer080@example.com,Mumbai,Maharashtra,2025-03-09,Premium
+CUST0081,Customer_081,customer081@example.com,Kochi,Kerala,2024-02-25,Corporate
+CUST0082,Customer_082,customer082@example.com,Bangalore,Karnataka,2024-03-03,Premium
+CUST0083,Customer_083,customer083@example.com,Mumbai,Maharashtra,2024-04-21,Regular
+CUST0084,Customer_084,customer084@example.com,Vijayawada,Andhra Pradesh,2024-07-13,Corporate
+CUST0085,Customer_085,customer085@example.com,Kochi,Kerala,2024-05-23,Premium
+CUST0086,Customer_086,customer086@example.com,Chennai,Tamil Nadu,2024-10-12,Premium
+CUST0087,Customer_087,customer087@example.com,Vijayawada,Andhra Pradesh,2024-03-18,Premium
+CUST0088,Customer_088,customer088@example.com,Bangalore,Karnataka,2024-02-21,Corporate
+CUST0089,Customer_089,customer089@example.com,Hyderabad,Telangana,2024-04-05,Regular
+CUST0090,Customer_090,customer090@example.com,Chennai,Tamil Nadu,2025-02-20,Premium
+CUST0091,Customer_091,customer091@example.com,Kochi,Kerala,2024-08-06,Premium
+CUST0092,Customer_092,customer092@example.com,Hyderabad,Telangana,2024-06-17,Premium
+CUST0093,Customer_093,customer093@example.com,Hyderabad,Telangana,2025-02-03,Premium
+CUST0094,Customer_094,customer094@example.com,Kochi,Kerala,2024-10-19,Premium
+CUST0095,Customer_095,customer095@example.com,Kochi,Kerala,2024-06-07,Regular
+CUST0096,Customer_096,customer096@example.com,Pune,Maharashtra,2024-08-10,Regular
+CUST0097,Customer_097,customer097@example.com,Hyderabad,Telangana,2024-11-17,Regular
+CUST0098,Customer_098,customer098@example.com,Hyderabad,Telangana,2025-08-21,Premium
+CUST0099,Customer_099,customer099@example.com,Chennai,Tamil Nadu,2024-02-28,Corporate
+CUST0100,Customer_100,customer100@example.com,Bangalore,Karnataka,2024-07-09,Regular

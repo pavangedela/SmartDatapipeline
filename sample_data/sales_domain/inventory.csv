@@ -1,0 +1,6 @@
+inventory_id,product_id,warehouse_location,quantity_available,last_restocked
+701,201,Warehouse Alpha,120,2026-01-25
+702,202,Warehouse Beta,45,2026-01-28
+703,203,Warehouse Gamma,30,2026-01-30
+704,204,Warehouse Alpha,200,2026-02-01
+705,205,Warehouse Beta,85,2026-02-02

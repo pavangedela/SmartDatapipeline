@@ -1,0 +1,5 @@
+mark_id,student_id,subject,score,grade
+M501,S101,Database Management,92,A
+M502,S102,Machine Learning,95,A
+M503,S103,Circuit Analysis,78,B
+M504,S104,Algorithms,88,A
